@@ -18,12 +18,12 @@ There is the list of statements in Nougaro :
 They are exactly same as Python ones :
 | Nougaro   | Python    | Comments                        |
 |-----------|-----------|---------------------------------|
-| ==        | ==        | is equal to                     |
-| !=        | !=        | is different than               |
-| <         | <         | is strictly inferior to         |
-| <=        | <=        | is inferior or equal to         |
-| \>        | \>        | is strictly superior to         |
-| \>=       | \>=       | is superior or equal to         |
+| ==        | ==        | equals to                       |
+| !=        | !=        | different than                  |
+| <         | <         | less than                       |
+| <=        | <=        | less than or equals             |
+| \>        | \>        | greater than                    |
+| \>=       | \>=       | greater than or equals          |
 
 # Logical operators
 There is one logical operator that isn't here in Python. There is a list :
