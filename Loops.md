@@ -6,7 +6,7 @@
 | for       | for       |
 ## Usage
 * `while <cond> then <expr>`
-* for <identifier> = <start value> to <end value> (step <step>) then <expr>
+* `for <identifier> = <start value> to <end value> (step <step>) then <expr>`
 
 IMPORTANT NOTE : start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
 
