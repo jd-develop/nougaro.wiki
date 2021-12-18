@@ -6,6 +6,7 @@ In Nougaro, Strings work like in Python:
   * \\"  :  "
   * \\n  :  backline
   * \\t  :  tab
+  * \\\\  : backslash
 
 # Operations
 * You can add strings: `'str' + 'str'` = `'strstr'`
@@ -16,7 +17,7 @@ In Nougaro, Strings work like in Python:
 * `'Hello world'`
 * `"Hello " + 'world'`
 * `"Hello, " * 2 + 'world'`
-* `"Hello\\nworld"`
-* `"Hello\\tworld"`
-* `'I\\'m a str'`
-* `"He said: \\"I'm a str\\""`
+* `"Hello\nworld"`
+* `"Hello\tworld"`
+* `'I\'m a str'`
+* `"He said: \"I'm a str\""`
