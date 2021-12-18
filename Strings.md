@@ -8,8 +8,8 @@ In Nougaro, Strings work like in Python:
   * \\t  :  tab
 
 # Operations
-* You can add strings: 'str' + 'str' = 'strstr'
-* Or multiply them: 'str' * 3 = 'strstrstr'
+* You can add strings: `'str' + 'str'` = `'strstr'`
+* Or multiply them: `'str' * 3` = `'strstrstr'`
 
 # Examples
 * `"Hello world"`
