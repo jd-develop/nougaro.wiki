@@ -8,6 +8,6 @@ If you want to learn the language, visit pages following theses steps:
 * [Strings](https://github.com/jd-develop/nougaro/wiki/Strings)
 * [Tests and logic](https://github.com/jd-develop/nougaro/wiki/Tests-statements,-operator-and-logical-operators)
 * [Functions](https://github.com/jd-develop/nougaro/wiki/Functions)
-* [Loops](https://github.com/jd-develop/nougaro/wiki/Loops).
+* [Loops](https://github.com/jd-develop/nougaro/wiki/Loops)
 
 Enjoy !
