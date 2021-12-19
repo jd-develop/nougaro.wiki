@@ -1,7 +1,8 @@
 # Lists
 In Nougaro, Lists work like in Python:
-* [] is an empty list
-* [1, 2, "helloworld"] is a list with some elements.
+* `[]` is an empty list
+* `[1, 2, "helloworld"]` is a list with some elements.
+* A list can contain every types of elements (numbers, strings, lists...)
 
 # Operations
 * You can add elements to lists: `[1, 2, 'str'] + '3'` = `[1, 2, 'str', 3]`
