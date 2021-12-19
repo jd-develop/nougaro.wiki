@@ -10,6 +10,8 @@
 
 IMPORTANT NOTE : start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
 
+* It returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, just divide the entire loop by -1.
+
 # Examples
 
 * `while foo == bar or variable <= foo then var foo = foo + 1`
