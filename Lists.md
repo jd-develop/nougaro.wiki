@@ -5,7 +5,7 @@ In Nougaro, Lists work like in Python:
 * A list can contain every types of elements (numbers, strings, lists...)
 
 # Operations
-* You can add elements to lists: `[1, 2, 'str'] + '3'` = `[1, 2, 'str', 3]`
-* Expand lists with multiplication: `[1, 2, 'str'] * [3, 4, 'str2']` = `[1, 2, 'str', 3, 4, 'str2']`
+* You can add elements to lists: `[1, 2, 'str'] + '3'` = `[1, 2, 'str', 3]`. Can be released with `append([1, 2, 'str'], 3)`
+* Expend lists with multiplication: `[1, 2, 'str'] * [3, 4, 'str2']` = `[1, 2, 'str', 3, 4, 'str2']`. Can be released with `expend([1, 2, 'str'], [3, 4, 'str2'])`
 * Get elements with division: `[1, 2, 'str'] / 0` = `1`, `[1, 2, 'str'] / -1` = `'str'`
-* Pop elements with substraction: `[1, 2, 'str'] - 0` = `[2, 'str']`, `[1, 2, 'str'] - -1` = `[1, 2]`
+* Pop elements with substraction: `[1, 2, 'str'] - 0` = `[2, 'str']`, `[1, 2, 'str'] - -1` = `[1, 2]`. Can be released with `pop([1, 2, 'str'], 0)`
