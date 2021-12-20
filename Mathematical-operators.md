@@ -1,6 +1,6 @@
 # Operators
 
-Here are the mathematicals operators avaible in Nougaro (ordored by priority) :
+Here are the mathematical operators avaible in Nougaro (ordored by priority) :
 
 | Nougaro   | Python    | Comments                        |
 |-----------|-----------|---------------------------------|
