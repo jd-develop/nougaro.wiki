@@ -1,0 +1,23 @@
+# List of built-in functions
+## Basics
+* `print(str)` : prints str in console. Example : `print("hello, world!")`
+* `input()` : inputs a str.
+* `input_int()` : inputs an int.
+
+## Python `isinstance`
+* `is_num(value)` : `isinstance(value, Number)`. Number is int and float.
+* `is_str(value)` : `isinstance(value, String)`.
+* `is_list(value)` : `isinstance(value, List)`.
+* `is_func(value)` : `isinstance(value, BaseFunction)`. BaseFunction is BuiltInFunction and Function.
+
+## Lists operators
+* `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
+* `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
+* `extend(list1, list2)` : append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable.
+
+## Technical
+* `exit()` : just quits the interpreter.
+* `clear()` : clears the screen.
+
+## Mathematical functions
+Please refer to [Mathematical functions](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants).
