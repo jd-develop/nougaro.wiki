@@ -10,6 +10,6 @@
 * `atan(tan)` : calculates arctangent of an tan (result in radians). _tan ∈ **R**_
 
 # Mathematical constants
-* `math_pi` : pi. _3.141592653589793_
+* `math_pi` : [Pi](https://en.wikipedia.org/wiki/Pi). _3.141592653589793_
 * `sqrt_pi` : square root of pi (`sqrt(math_pi)`). _1.7724538509055159_
 * `math_e` : [Euler's number](https://en.wikipedia.org/wiki/E_(mathematical_constant)). _2.718281828459045_
