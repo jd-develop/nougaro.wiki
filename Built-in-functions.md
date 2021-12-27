@@ -21,6 +21,7 @@
 * `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
 * `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
 * `extend(list1, list2)` : append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable.
+* `get(list, index)` : returns the element of the list at the given index
 
 ## Technical
 * `exit()` : just quits the interpreter.
