@@ -11,6 +11,12 @@
 * `is_list(value)` : `isinstance(value, List)`.
 * `is_func(value)` : `isinstance(value, BaseFunction)`. BaseFunction is BuiltInFunction and Function.
 
+## Type conversions
+* `str(value)` : value to string
+* `int(value)` : value to integer
+* `float(value)` : value to float
+* `list(value)` : value to list
+
 ## Lists operators
 * `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
 * `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
