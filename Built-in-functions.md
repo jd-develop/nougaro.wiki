@@ -4,7 +4,8 @@
 * `input()` : inputs a str.
 * `input_int()` : inputs an int.
 
-## Python `isinstance`
+## Types and Python `isinstance`
+* `type(value)` : returns a str of the type. It can be 'str', 'int', 'float', 'list', 'func', 'built-in func'.
 * `is_num(value)` : `isinstance(value, Number)`. Number is int and float.
 * `is_str(value)` : `isinstance(value, String)`.
 * `is_list(value)` : `isinstance(value, List)`.
