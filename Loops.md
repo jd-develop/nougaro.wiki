@@ -7,6 +7,7 @@
 ## Usage
 * `while <cond> then <expr>`
 * `for <identifier> = <start value> to <end value> (step <step>) then <expr>`
+* `for <identifier> in <list> then <expr>`
 
 IMPORTANT NOTE : start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
 
@@ -18,3 +19,4 @@ IMPORTANT NOTE : start value CAN BE LESS THAN end value!! In this case, don't fo
 * `for foo = 10 to 20 then var bar = bar + foo + variable/3`
 * `for foo = -10 to 0 step 2 then var bar = bar + variable*2`
 * `for foo = 10 to -23 step -4 then var variable = bar + foo^3`
+* `for foo in [3, 2, "string", bar](1, 2, -1) then foo+bar`
