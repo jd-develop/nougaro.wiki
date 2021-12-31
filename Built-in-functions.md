@@ -1,8 +1,8 @@
 # List of built-in functions
 ## Basics
 * `print(str)` : prints str in console. Example : `print("hello, world!")`
-* `input()` : inputs a str.
-* `input_int()` : inputs an int.
+* `input(text_to_display)` : inputs a str. `text_to_display` is optional.
+* `input_int(text_to_display)` : inputs an int. `text_to_display` is optional.
 
 ## Types and Python `isinstance`
 * `type(value)` : returns a str of the type. It can be 'str', 'int', 'float', 'list', 'func', 'built-in func'.
@@ -24,7 +24,7 @@
 * `get(list, index)` : returns the element of the list at the given index
 
 ## Technical
-* `exit()` : just quits the interpreter.
+* `exit(stop_code)` : just quits the interpreter. `stop_code` is optional.
 * `clear()` : clears the screen.
 * `void()` : do nothing. Returns 0.
 
