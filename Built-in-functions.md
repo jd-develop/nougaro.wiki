@@ -26,6 +26,7 @@
 ## Technical
 * `exit()` : just quits the interpreter.
 * `clear()` : clears the screen.
+* `void()` : do nothing. Returns 0.
 
 ## Mathematical functions
 Please refer to [Mathematical functions](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants).
