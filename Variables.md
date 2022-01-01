@@ -13,10 +13,11 @@
 * Just give the identifier : `foo`
 
 # Types
-There is 3 types :
+There is 4 types :
 * int (integers)
 * float (floats)
 * str ([strings](https://github.com/jd-develop/nougaro/wiki/Strings/))
+* NoneType (None)
 
 # Examples
 * `var foo = var bar = 12`
