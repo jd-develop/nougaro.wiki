@@ -1,15 +1,18 @@
 # List of built-in functions
 ## Basics
-* `print(str)` : prints str in console. Example : `print("hello, world!")`
+* `print(str)` : prints str in console. Returns None. Example : `print("hello, world!")`.
+* `print_ret(str)` : prints str in console and returns it. Example : `print_ret("hello, world!")`
 * `input(text_to_display)` : inputs a str. `text_to_display` is optional.
 * `input_int(text_to_display)` : inputs an int. `text_to_display` is optional.
 
 ## Types and Python `isinstance`
+Note : Python `isinstance()` returns `True` if `value` is an object of the given type.
 * `type(value)` : returns a str of the type. It can be 'str', 'int', 'float', 'list', 'func', 'built-in func'.
 * `is_num(value)` : `isinstance(value, Number)`. Number is int and float.
 * `is_str(value)` : `isinstance(value, String)`.
 * `is_list(value)` : `isinstance(value, List)`.
 * `is_func(value)` : `isinstance(value, BaseFunction)`. BaseFunction is BuiltInFunction and Function.
+* `is_none(value)` : `isinstance(value, NoneValue)`. NoneValue is None.
 
 ## Type conversions
 * `str(value)` : value to string
@@ -25,8 +28,8 @@
 
 ## Technical
 * `exit(stop_code)` : just quits the interpreter. `stop_code` is optional.
-* `clear()` : clears the screen.
-* `void()` : do nothing. Returns 0.
+* `clear()` : clears the screen. Returns None.
+* `void()` : do nothing. Returns None.
 
 ## Mathematical functions
 Please refer to [Mathematical functions](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants).
