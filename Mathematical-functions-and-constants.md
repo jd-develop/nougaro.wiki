@@ -1,5 +1,6 @@
 # Mathematical functions
 * `sqrt(number)` : calculates the square root of a number n. _n ∈ **R+**_
+* `math_root(number, k)` : calculates the k root of a number n. _n ∈ **R+**, k ∈ **R**_
 * `degrees(angle)` : transform a radian angle to a degree angle. _angle ∈ **R**_
 * `radians(angle)` : transform a degree angle to a radian angle. _angle ∈ **R**_
 * `sin(angle)` : calculates sine of an angle in radians. _angle ∈ **R**_
