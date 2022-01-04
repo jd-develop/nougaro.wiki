@@ -25,6 +25,8 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
 * `extend(list1, list2)` : append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable.
 * `get(list, index)` : returns the element of the list at the given index
+* `max(list, ignore_not_num)` : returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
+* `min(list, ignore_not_num)` : returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
 
 ## Technical
 * `exit(stop_code)` : just quits the interpreter. `stop_code` is optional.
