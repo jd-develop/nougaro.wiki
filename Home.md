@@ -3,6 +3,7 @@ Welcome to the Nougaro wiki!
 Here you can find documentation about the Nougaro programming language!
 
 If you want to learn the language, visit pages following theses steps:
+* [Basic syntax](https://github.com/jd-develop/nougaro/wiki/Basic-syntax)
 * [Mathematical operators](https://github.com/jd-develop/nougaro/wiki/Mathematical-operators)
 * [Variables](https://github.com/jd-develop/nougaro/wiki/Variables)
 * [Strings](https://github.com/jd-develop/nougaro/wiki/Strings)
