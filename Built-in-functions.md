@@ -8,11 +8,12 @@
 ## Types and Python `isinstance`
 Note : Python `isinstance()` returns `True` if `value` is an object of the given type.
 * `type(value)` : returns a str of the type. It can be 'str', 'int', 'float', 'list', 'func', 'built-in func'.
-* `is_num(value)` : `isinstance(value, Number)`. Number is int and float.
-* `is_str(value)` : `isinstance(value, String)`.
-* `is_list(value)` : `isinstance(value, List)`.
-* `is_func(value)` : `isinstance(value, BaseFunction)`. BaseFunction is BuiltInFunction and Function.
-* `is_none(value)` : `isinstance(value, NoneValue)`. NoneValue is None.
+* `is_int(value)` : returns True if value is an int, False if it is not. Corresponds to `isinstance(value, int)`.
+* `is_float(value)` : returns True if value is a float, False if it is not. Corresponds to `isinstance(value, float)`.
+* `is_str(value)` : returns True if value is a str, False if it is not. Corresponds to `isinstance(value, str)`.
+* `is_list(value)` : returns True if value is a list, False if it is not. Corresponds to `isinstance(value, list)`.
+* `is_func(value)` : returns True if value is an function, False if it is not. Corresponds to `isinstance(value, BaseFunction)` where `BaseFunction` is function and builtin function.
+* `is_none(value)` : returns True if value is None, False if it is not. Corresponds to `isinstance(value, NoneValue)` or `value is None`.
 
 ## Type conversions
 * `str(value)` : value to string
