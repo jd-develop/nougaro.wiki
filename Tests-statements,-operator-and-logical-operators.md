@@ -31,7 +31,7 @@ There is one logical operator that isn't here in Python. There is a list :
 |-----------|-----------|---------------------------------|
 | and       | and       | logical 'and'                   |
 | or        | or        | logical 'or'                    |
-| exclor    | ^         | logical 'exclusive or'          |
+| xor       | ^         | logical 'exclusive or'          |
 | not       | not       | logical 'not' (inverter)        |
 
 # Logicals constants
@@ -44,5 +44,5 @@ There is one logical operator that isn't here in Python. There is a list :
 
 * `if foo == bar then var foo = 12`
 * `if bar != foo then var foo = 12 else var bar = 13`
-* `if foo > bar and 12 <= variable then var bar = variable elif foo < bar exclor foo > variable then var foo = 3`
-* `if foo > bar and 12 <= variable then var bar = variable elif foo < bar exclor foo > variable then var foo = 3 else var foo = 12`
+* `if foo > bar and 12 <= variable then var bar = variable elif foo < bar xor foo > variable then var foo = 3`
+* `if foo > bar and 12 <= variable then var bar = variable elif foo < bar xor foo > variable then var foo = 3 else var foo = 12`
