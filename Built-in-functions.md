@@ -10,6 +10,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `type(value)` : returns a str of the type. It can be 'str', 'int', 'float', 'list', 'func', 'built-in func'.
 * `is_int(value)` : returns True if value is an int, False if it is not. Corresponds to `isinstance(value, int)`.
 * `is_float(value)` : returns True if value is a float, False if it is not. Corresponds to `isinstance(value, float)`.
+* `is_num(value)` : returns True if value is a float or an int, False if it is not. Corresponds to `isinstance(value, float) or isinstance(value, int)`.
 * `is_str(value)` : returns True if value is a str, False if it is not. Corresponds to `isinstance(value, str)`.
 * `is_list(value)` : returns True if value is a list, False if it is not. Corresponds to `isinstance(value, list)`.
 * `is_func(value)` : returns True if value is an function, False if it is not. Corresponds to `isinstance(value, BaseFunction)` where `BaseFunction` is function and builtin function.
