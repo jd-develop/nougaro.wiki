@@ -9,6 +9,17 @@
   * `noug_version` (depending the version, str type).
 * A variable definition return the expr given so it can be used in mathematicals operations : `1 + (var foo = 2)` retuns 3
 
+# Modification
+You can modify variables by multiple ways:
+* `var a = value`
+* `var a += value`
+* `var a -= value`
+* `var a *= value`
+* `var a /= value`
+* `var a ^= value`
+* `var a //= value`
+* `var a %= value`
+
 # Access
 Just give the identifier : `foo`
 
