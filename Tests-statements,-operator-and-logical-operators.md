@@ -24,6 +24,11 @@ They are exactly same as Python ones :
 | <=        | <=        | less than or equals             |
 | \>        | \>        | greater than                    |
 | \>=       | \>=       | greater than or equals          |
+| in        | in        | check if a value is in another  |
+
+Note that the `in` keyword can check if :
+* `int`, `str` or `NoneValue` is in another `str`
+* any value is in a `list`
 
 # Logical operators
 There is one logical operator that isn't here in Python. There is a list :
@@ -44,5 +49,21 @@ There is one logical operator that isn't here in Python. There is a list :
 
 * `if foo == bar then var foo = 12`
 * `if bar != foo then var foo = 12 else var bar = 13`
-* `if foo > bar and 12 <= variable then var bar = variable elif foo < bar xor foo > variable then var foo = 3`
-* `if foo > bar and 12 <= variable then var bar = variable elif foo < bar xor foo > variable then var foo = 3 else var foo = 12`
+*
+```
+if foo > bar and 12 <= variable then
+    var bar = variable
+elif foo < bar xor foo > variable then
+    var foo = 3
+end
+```
+*
+```
+if foo > bar and 12 <= variable then
+    var bar = variable
+elif foo < bar xor foo > variable then
+    var foo = 3
+else
+    var foo = 12
+end
+```
