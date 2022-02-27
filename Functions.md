@@ -6,6 +6,10 @@
 * Note that the variables created outside the function and before its definition are accessible inside the fonction, but modifications are not saved.
 * There can be 0 parameters.
 
+# `return` statement
+
+In the code executed by your function, there can be the `return` statement. It stops the function. If a value is placed after the statement, the function will return this value at the call. In the other cases, it will return `None`.
+
 # Call
 
 * Call your function simply with parenthesis with args inside like this : `func(arg1, arg2)`
@@ -20,3 +24,13 @@ var d = 5
 if foo(c, d) == bar(c, d) then var e = True else var e = False
 ```
 In this case e = 1 :)
+
+```
+def foo(a, b)
+    if a == 2 then
+        return a + b
+    else
+        return b
+    end
+end
+```
