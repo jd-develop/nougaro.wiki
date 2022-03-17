@@ -34,6 +34,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `exit(stop_code)` : just quits the interpreter. `stop_code` is optional.
 * `clear()` : clears the screen. Returns None.
 * `void()` : do nothing. Returns None.
+* `run(file_name)` : execute the code in the file `file_name`. `file_name` is a `str`.
 
 ## Mathematical functions
 Please refer to [Mathematical functions](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants).
