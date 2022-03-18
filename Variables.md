@@ -19,6 +19,9 @@ You can modify variables by multiple ways:
 * `var a ^= value`
 * `var a //= value`
 * `var a %= value`
+* `var a |= value` same as `var a = a or value`
+* `var a &= value` same as `var a = a and value`
+* `var a x= value` same as `var a = a xor value`
 
 # Access
 Just give the identifier : `foo`
