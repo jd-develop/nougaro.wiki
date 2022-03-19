@@ -28,6 +28,7 @@ It respects operation priority and you can use parenthesis.
 * `10 // 7` returns 1
 * `10 // 3` returns 3
 * `5 ^ 2` returns 25
+* `62 & 35` returns 34
 
 * `5 + 5 * 3 + 2` returns 22
 * `(5 + 5) * (3 + 2)` returns 50
