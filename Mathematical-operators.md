@@ -1,6 +1,6 @@
 # Operators
 
-Here are the mathematical operators avaible in Nougaro (ordored by priority) :
+Here are the mathematical operators avaible in Nougaro (ordered by priority) :
 
 | Nougaro   | Python    | Comments                        |
 |-----------|-----------|---------------------------------|
@@ -11,6 +11,9 @@ Here are the mathematical operators avaible in Nougaro (ordored by priority) :
 | //        | //        | floor division                  |
 | +         | +         | addition                        |
 | -         | -         | substraction                    |
+| &         | &         | bitwise 'and'                   |
+| |         | |         | bitwise 'or'                    |
+| ^^        | ^         | bitwise 'xor'                   |
 
 It respects operation priority and you can use parenthesis.
 
