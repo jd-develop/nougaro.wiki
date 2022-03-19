@@ -9,6 +9,7 @@
 * `asin(sin)` : calculates arcsine of an sin (result in radians). _sin ∈ [-1, 1]_
 * `acos(cos)` : calculates arccosine of an cos (result in radians). _cos ∈ [-1, 1]_
 * `atan(tan)` : calculates arctangent of an tan (result in radians). _tan ∈ **R**_
+* `abs(number)` : calculates absolute value of number. _n ∈ **R**_
 
 # Mathematical constants
 * `math_pi` : [Pi](https://en.wikipedia.org/wiki/Pi). _3.141592653589793_
