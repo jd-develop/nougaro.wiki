@@ -12,7 +12,7 @@ Here are the mathematical operators avaible in Nougaro (ordered by priority) :
 | +         | +         | addition                        |
 | -         | -         | substraction                    |
 | &         | &         | bitwise 'and'                   |
-| |         | |         | bitwise 'or'                    |
+| \|        | \|        | bitwise 'or'                    |
 | ^^        | ^         | bitwise 'xor'                   |
 
 It respects operation priority and you can use parenthesis.
