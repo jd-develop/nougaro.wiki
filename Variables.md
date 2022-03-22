@@ -27,7 +27,9 @@ You can modify variables by multiple ways:
 * `var a ^^= value`: same as `var a = a ^^ value`
 
 # Access
-Just give the identifier : `foo`
+To access to a variable, you can:
+* give the identifier: `foo` (returns the value of `foo`)
+* use the special syntax: `foo ? bar ? a ? b` (returns the value of `foo` if it is defined, else the value of `bar`... You can put as much `? identifier` as you want.)
 
 # Deletion
 If you don't need anymore a variable, you can delete it with the `del` keyword.
