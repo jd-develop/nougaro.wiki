@@ -22,6 +22,10 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `float(value)` : value to float
 * `list(value)` : value to list
 
+## String operators
+* `upper(value)` : Return upper-cased string. e.g. upper('nougaro') returns 'NOUGARO'.
+* `lower(value)` : Return lower-cased string. e.g. lower('NOUGARO') returns 'nougaro'.
+
 ## Lists operators
 * `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
 * `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
@@ -35,6 +39,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `clear()` : clears the screen. Returns None.
 * `void()` : do nothing. Returns None.
 * `run(file_name)` : execute the code in the file `file_name`. `file_name` is a `str`.
+* `system_call(cmd)` : calls `cmd`. Print the result of the command and return the stop code as str.
 
 ## Mathematical functions
 Please refer to [Mathematical functions](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants).
