@@ -4,7 +4,7 @@
 * `noug_version` : this is the string of the Nougaro version (e.g. "alpha 0.2".)
 
 ## OS informations
-* `os_name` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" -for MacOS-, "Java"...)
+* `os_name` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" -for MacOS-, "Java" -for Jython-...)
 * `os_release` : release of the OS (e.g. "10" for Windows 10, "Vista" for Windows Vista.)
 * `os_version` : version of the OS (e.g. "10.0.19044" for Windows 10 build 10.0.19044.)
 
