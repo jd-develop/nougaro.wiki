@@ -10,6 +10,7 @@ If you want to learn the language, visit pages following theses steps:
 * [Tests and logic](https://github.com/jd-develop/nougaro/wiki/Tests-statements,-operator-and-logical-operators)
 * [Functions](https://github.com/jd-develop/nougaro/wiki/Functions)
 * [Built-in functions](https://github.com/jd-develop/nougaro/wiki/Built-in-functions)
+* [Built-in variables](https://github.com/jd-develop/nougaro/wiki/Built-in-variables)
 * [Mathematical functions and constants](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants)
 * [Lists](https://github.com/jd-develop/nougaro/wiki/Lists)
 * [Loops](https://github.com/jd-develop/nougaro/wiki/Loops)
