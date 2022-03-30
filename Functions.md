@@ -13,6 +13,7 @@ In the code executed by your function, there can be the `return` statement. It s
 # Call
 
 * Call your function simply with parenthesis with args inside like this : `func(arg1, arg2)`
+* You can store args in a list and use `*list`. E.g. `func(*list_)`,  `func(*[1, 2, 3])`.
 
 # Examples
 
