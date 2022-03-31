@@ -3,7 +3,7 @@ In Nougaro, Lists work like in Python:
 * `[]` is an empty list
 * `[1, 2, "helloworld"]` is a list with some elements.
 * A list can contain every types of elements (numbers, strings, lists...)
-* To create a list with elements fromm another list (and other elements), you can use this syntax: `var list_ = [3, 4] ; print([1, 2, *list_, 5])` prints `[1, 2, 3, 4, 5]`.
+* To create a list with elements from another list (and other elements), you can use this syntax: `var list_ = [3, 4] ; print([1, 2, *list_, 5])` prints `[1, 2, 3, 4, 5]`.
 
 # Operations
 * You can add elements to lists: `[1, 2, 'str'] + '3'` = `[1, 2, 'str', 3]`. Can be released with `append([1, 2, 'str'], 3)`
