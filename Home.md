@@ -16,6 +16,6 @@ If you want to learn the language, visit pages following theses steps:
 * [Loops](https://github.com/jd-develop/nougaro/wiki/Loops)
 
 ## Modules
-* [Random](https://github.com/jd-develop/nougaro/wiki/modules/Random)
+* [Random](https://github.com/jd-develop/nougaro/wiki/Random)
 
 Enjoy !
