@@ -11,11 +11,11 @@ If you want to learn the language, visit pages following theses steps:
 * [Functions](https://github.com/jd-develop/nougaro/wiki/Functions)
 * [Built-in functions](https://github.com/jd-develop/nougaro/wiki/Built-in-functions)
 * [Built-in variables](https://github.com/jd-develop/nougaro/wiki/Built-in-variables)
-* [Mathematical functions and constants](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants)
 * [Lists](https://github.com/jd-develop/nougaro/wiki/Lists)
 * [Loops](https://github.com/jd-develop/nougaro/wiki/Loops)
 
 ## Modules
 * [Random](https://github.com/jd-develop/nougaro/wiki/Random)
+* [Math](https://github.com/jd-develop/nougaro/wiki/Math)
 
 Enjoy !
