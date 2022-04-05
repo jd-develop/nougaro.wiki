@@ -42,4 +42,4 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `system_call(cmd)` : calls `cmd`. Print the result of the command and return the stop code as str.
 
 ## Mathematical functions
-Please refer to [Mathematical functions](https://github.com/jd-develop/nougaro/wiki/Mathematical-functions-and-constants).
+Please refer to [Math module](https://github.com/jd-develop/nougaro/wiki/Math).
