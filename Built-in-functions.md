@@ -4,6 +4,7 @@
 * `print_ret(str)` : prints str in console and returns it. Example : `print_ret("hello, world!")`
 * `input(text_to_display)` : inputs a str. `text_to_display` is optional.
 * `input_int(text_to_display)` : inputs an int. `text_to_display` is optional.
+* `input_num(text_to_display)` : inputs an int or a float. `text_to_display` is optional.
 
 ## Types and Python `isinstance`
 Note : Python `isinstance()` returns `True` if `value` is an object of the given type.
