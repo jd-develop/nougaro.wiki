@@ -30,6 +30,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 ## Lists operators
 * `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
 * `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
+* `insert(list, value, index)` : append value at the given index in the list. `index` is optional. 
 * `extend(list1, list2, remove_duplicates)` : append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable. If `remove_duplicates` is True, removes the list2 elements already in list1 before extending. `remove_duplicates` is an optional argument, but must be a number.
 * `get(list, index)` : returns the element of the list at the given index
 * `max(list, ignore_not_num)` : returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
