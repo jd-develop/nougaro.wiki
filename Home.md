@@ -19,3 +19,5 @@ If you want to learn the language, visit pages following theses steps:
 * [Math](https://github.com/jd-develop/nougaro/wiki/Math)
 
 Enjoy !
+
+PS: there are some features indev, finnd them [here](https://github.com/jd-develop/nougaro/wiki/indev-features)

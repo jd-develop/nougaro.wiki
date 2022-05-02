@@ -24,8 +24,9 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `list(value)` : value to list
 
 ## String operators
-* `upper(value)` : Return upper-cased string. e.g. upper('nougaro') returns 'NOUGARO'.
-* `lower(value)` : Return lower-cased string. e.g. lower('NOUGARO') returns 'nougaro'.
+* `upper(value)` : Return upper-cased string. e.g. `upper('nougaro')` returns `'NOUGARO'`.
+* `lower(value)` : Return lower-cased string. e.g. `lower('NOUGARO')` returns `'nougaro'`.
+* `split(value, char)` : Return splitted string. e.g. `split('a b c')` returns `['a', 'b', 'c']` ; `split('a b c', 'b')` returns `['a ', ' c']`. `char` is optional.
 
 ## Lists operators
 * `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
