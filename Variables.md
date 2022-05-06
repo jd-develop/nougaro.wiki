@@ -25,6 +25,11 @@ You can modify variables by multiple ways:
 * `var a |= value`: same as `var a = a | value`
 * `var a &= value`: same as `var a = a & value`
 * `var a ^^= value`: same as `var a = a ^^ value`
+* `var a === value`: same as `var a = a == value`
+* `var a <== value`: same as `var a = a <= value`
+* `var a <<= value`: same as `var a = a < value`
+* `var a >== value`: same as `var a = a >= value`
+* `var a >>= value`: same as `var a = a > value`
 
 # Access
 To access to a variable, you can:
