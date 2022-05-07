@@ -13,6 +13,7 @@ If you want to learn the language, visit pages following theses steps:
 * [Built-in variables](https://github.com/jd-develop/nougaro/wiki/Built-in-variables)
 * [Lists](https://github.com/jd-develop/nougaro/wiki/Lists)
 * [Loops](https://github.com/jd-develop/nougaro/wiki/Loops)
+* [Files](https://github.com/jd-develop/nougaro/wiki/Files)
 
 ## Modules
 * [Random](https://github.com/jd-develop/nougaro/wiki/Random)
