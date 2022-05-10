@@ -1,21 +1,50 @@
 # Loops
 ## List
-| Nougaro   | Python    |
-|-----------|-----------|
-| while     | while     |
-| for       | for       |
+| Nougaro                | Python    | C#              |
+|------------------------|-----------|-----------------|
+| while                  | while     | while           |
+| for                    | for       | for and foreach |
+| do ... then loop while | (nothing) | do ... while    |
 ## Usage
-* `while <cond> then <expr>`
-* `for <identifier> = <start value> to <end value> (step <step>) then <expr>`
-* `for <identifier> in <list> then <expr>`
+* ```
+  while <cond> then
+      <statements>
+  end
+  ```
+* ```
+  for <identifier> in <list> then
+      <statements>
+  end
+  ```
+* ```
+  for <identifier> = <start value> to <end value> (step <step>)
+      <statements>
+  end
+  ```
+* ```
+  do
+      <statements>
+  then loop while <condition>
+  ```
+* `while <cond> then <statement>`
+* `for <identifier> = <start value> to <end value> (step <step>) then <statement>`
+* `for <identifier> in <list> then <statement>`
+* `do <statement> then loop while <condition>`
 
-IMPORTANT NOTE : start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
+## Note for `for` loops
+For `for` loops, start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
 
-* It returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, just divide the entire loop by -1.
+## `DO ... THEN LOOP WHILE` BEHAVIOR
+The fist time the loop is executed, the `do` body is executed even if the condition is false, then it executes like a normal `while` loop.
 
 # `break`, `continue`
-* The `break` statement completely stops the loop. The value is not added to the returned list.
-* The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended.
+* The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list.
+* The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. If there is a returned list and depending of the loop and the code within, `continue` can add `None` or absolutly nothing to the list.
+* `continue` and `break` work normally at the first execution of a `do` body.
+
+# Returns
+* If you use the multi-line statement, it returns `None`.
+* If you use the single-line statement, it returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, just divide the entire loop by -1.
 
 # Examples
 
@@ -24,13 +53,22 @@ IMPORTANT NOTE : start value CAN BE LESS THAN end value!! In this case, don't fo
 * `for foo = -10 to 0 step 2 then var bar = bar + variable*2`
 * `for foo = 10 to -23 step -4 then var variable = bar + foo^3`
 * `for foo in [3, 2, "string", bar](1, 2, -1) then foo+bar`
-*
-```
-var list_ = []
-for foo = 1 to 10 step 0.5 then
-    if foo == 3 then continue
-    if foo == 8.5 then break
-    var list_ += foo
-end
-```
-In the case below, `list_` is equal to `[1, 1.5, 2.0, 2.5, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]`
+* ```
+  var list_ = []
+  for foo = 1 to 10 step 0.5 then
+      if foo == 3 then continue
+      if foo == 8.5 then break
+      var list_ += foo
+  end
+  ```
+ In the case below, `list_` is equal to `[1, 1.5, 2.0, 2.5, 3.5, 4.0, 4.5, 5.0, 5.5, 6.0, 6.5, 7.0, 7.5, 8.0]`.
+* ```
+  var a = 0
+  var list_ = []
+  do
+      append(list_, a)
+      if a == 9 then; var a += 2; continue; end
+      var a += 1
+  then loop while a != 20
+  ```
+ In the case below, `list_` is equal to `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19]`.
