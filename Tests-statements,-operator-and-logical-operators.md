@@ -14,6 +14,22 @@ There is the list of statements in Nougaro :
 `if <cond> then <expr> (elif <cond> then <expr>)(else <expr>)`
 (`(word)` : optional)
 
+Multi-line :
+```
+if <cond> then
+    <some code here>
+end
+```
+
+```
+if <cond> then
+    <some code here>
+else
+    <some other code>
+end
+```
+etc.
+
 # Test operators
 They are exactly same as Python ones :
 | Nougaro   | Python    | Comments                        |
