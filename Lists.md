@@ -12,3 +12,5 @@ In Nougaro, Lists work like in Python:
 * Get one element with division: `[1, 2, 'str'] / 0` = `1`, `[1, 2, 'str'] / -1` = `'str'`
 * Get one or more elements with call: `[0, 1, 2, 3, 4](3, -2)` = `[3, 3]`
 * Pop elements with substraction: `[1, 2, 'str'] - 0` = `[2, 'str']`, `[1, 2, 'str'] - -1` = `[1, 2]`. Can be released with `pop([1, 2, 'str'], 0)`
+* Insert elements with `insert(list, index, value)`.
+* Replace elements with `insert(list, index, value)`.
