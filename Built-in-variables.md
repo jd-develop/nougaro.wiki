@@ -1,12 +1,15 @@
 # List of built-in variables
 
 ## Nougaro informations
-* `noug_version` : this is the string of the Nougaro version (e.g. "alpha 0.2".)
+* `__noug_version__` : this is the string of the Nougaro version (e.g. "alpha 0.2".)
 
 ## OS informations
-* `os_name` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" -for MacOS-, "Java" -for Jython-...)
-* `os_release` : release of the OS (e.g. "10" for Windows 10, "Vista" for Windows Vista.)
-* `os_version` : version of the OS (e.g. "10.0.19044" for Windows 10 build 10.0.19044.)
+* `__os_name__` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" -for MacOS-, "Java" -for Jython-...)
+* `__os_release__` : release of the OS (e.g. "10" for Windows 10, "Vista" for Windows Vista.)
+* `__os_version__` : version of the OS (e.g. "10.0.19044" for Windows 10 build 19044.)
+
+## Technical information
+* `__symbol_table__` : string of the internal "p-formated" symbols dict.
 
 # Examples
 ```
