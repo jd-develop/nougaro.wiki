@@ -2,7 +2,7 @@
 
 The `math` module can be imported with the statement `import math`.
 
-The `math` module is used to do math.
+The `math` module is used to do math. To do statistics, use the [`statistics`](https://github.com/jd-develop/nougaro/wiki/Statistics) module.
 
 # Functions
 * `math_sqrt(number)` : calculates the square root of a number n. _n ∈ **R+**_
