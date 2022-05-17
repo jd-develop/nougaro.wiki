@@ -16,9 +16,10 @@ If you want to learn the language, visit pages following theses steps:
 * [Files](https://github.com/jd-develop/nougaro/wiki/Files)
 
 ## Modules
-* [Random](https://github.com/jd-develop/nougaro/wiki/Random)
 * [Math](https://github.com/jd-develop/nougaro/wiki/Math)
+* [Random](https://github.com/jd-develop/nougaro/wiki/Random)
 * [Statistics](https://github.com/jd-develop/nougaro/wiki/Statistics)
+* [Time](https://github.com/jd-develop/nougaro/wiki/Time)
 
 Enjoy !
 
