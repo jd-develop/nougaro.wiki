@@ -43,6 +43,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `clear()` : clears the screen. Returns None.
 * `void()` : do nothing. Returns None.
 * `run(file_name)` : execute the code in the file `file_name`. `file_name` is a `str`.
+* `example(example_name)` : execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`.
 * `system_call(cmd)` : calls `cmd`. Print the result of the command and return the stop code as str.
 
 ## Mathematical functions
