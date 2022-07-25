@@ -1,7 +1,8 @@
 # List of built-in variables
 
 ## Nougaro informations
-* `__noug_version__` : this is the string of the Nougaro version (e.g. "alpha 0.2".)
+* `__noug_version__`: string of the Nougaro version (e.g. "alpha 0.8".)
+* `__python_version__`: string of the Python version (e.g. "3.10.5")
 
 ## OS informations
 * `__os_name__` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" -for MacOS-, "Java" -for Jython-...)
@@ -13,12 +14,12 @@
 
 # Examples
 ```
-print("You use nougaro version " + noug_version)
-print("You use " + os_name + " " + os_release + " " + os_version)
+print("You use nougaro version " + __noug_version__ + ", interpreted with Python " + __python_version__)
+print("You use " + __os_name__ + " " + __os_release__ + " " + __os_version__)
 ```
 On the Jean Dubois' computer, under Windows 10 21H2, it returns :
 ```
-You use nougaro version alpha 0.2
+You use nougaro version alpha 0.8.1, interpreted with Python 3.10.5
 You use Windows 10 10.0.19044
 ```
 
