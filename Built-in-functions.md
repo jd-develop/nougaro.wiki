@@ -27,6 +27,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `upper(value)` : Return upper-cased string. e.g. `upper('nougaro')` returns `'NOUGARO'`.
 * `lower(value)` : Return lower-cased string. e.g. `lower('NOUGARO')` returns `'nougaro'`.
 * `split(value, char)` : Return splitted string. e.g. `split('a b c')` returns `['a', 'b', 'c']` ; `split('a b c', 'b')` returns `['a ', ' c']`. `char` is optional.
+* `len(value)` : returns the number of elements in (the lenght of) a list, or the number of chars in a str.
 
 ## Lists operators
 * `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
@@ -37,6 +38,7 @@ Note : Python `isinstance()` returns `True` if `value` is an object of the given
 * `get(list, index)` : returns the element of the list at the given index
 * `max(list, ignore_not_num)` : returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
 * `min(list, ignore_not_num)` : returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
+* `len(value)` : returns the number of elements in (the lenght of) a list, or the number of chars in a str.
 
 ## Technical
 * `exit(stop_code)` : just quits the interpreter. `stop_code` is optional.
