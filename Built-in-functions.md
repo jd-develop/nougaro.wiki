@@ -40,7 +40,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `min(list, ignore_not_num)`: returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
 * `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
 
-## Liscence
+## License
 * `__gpl__(print_in_term)`: if `print_in_term` is `True`, prints the General Public Liscence 3.0 in the terminal. Else, opens it in the default system program. `print_in_term` is optional (default: `False`)
 
 ## Technical
