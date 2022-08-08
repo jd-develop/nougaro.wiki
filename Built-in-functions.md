@@ -1,52 +1,55 @@
 # List of built-in functions
 ## Basics
-* `print(str)` : prints str in console. Returns None. Example : `print("hello, world!")`.
-* `print_ret(str)` : prints str in console and returns it. Example : `print_ret("hello, world!")`
-* `input(text_to_display)` : inputs a str. `text_to_display` is optional.
-* `input_int(text_to_display)` : inputs an int. `text_to_display` is optional.
-* `input_num(text_to_display)` : inputs an int or a float. `text_to_display` is optional.
+* `print(str)`: prints str in console. Returns None. Example: `print("hello, world!")`.
+* `print_ret(str)`: prints str in console and returns it. Example: `print_ret("hello, world!")`
+* `input(text_to_display)`: inputs a str. `text_to_display` is optional.
+* `input_int(text_to_display)`: inputs an int. `text_to_display` is optional.
+* `input_num(text_to_display)`: inputs an int or a float. `text_to_display` is optional.
 
 ## Types and Python `isinstance`
-Note : Python `isinstance()` returns `True` if `value` is an object of the given type.
-* `type(value)` : returns a str of the type. It can be `str`, `int`, `float`, `list`, `func`, `built-in func`, ...
-* `is_int(value)` : returns True if value is an int, False if it is not. Corresponds to `isinstance(value, int)`.
-* `is_float(value)` : returns True if value is a float, False if it is not. Corresponds to `isinstance(value, float)`.
-* `is_num(value)` : returns True if value is a float or an int, False if it is not. Corresponds to `isinstance(value, float) or isinstance(value, int)`.
-* `is_str(value)` : returns True if value is a str, False if it is not. Corresponds to `isinstance(value, str)`.
-* `is_list(value)` : returns True if value is a list, False if it is not. Corresponds to `isinstance(value, list)`.
-* `is_func(value)` : returns True if value is an function, False if it is not. Corresponds to `isinstance(value, BaseFunction)` where `BaseFunction` is function and builtin function.
-* `is_none(value)` : returns True if value is None, False if it is not. Corresponds to `isinstance(value, NoneValue)` or `value is None`.
+Note: Python `isinstance()` returns `True` if `value` is an object of the given type.
+* `type(value)`: returns a str of the type. It can be `str`, `int`, `float`, `list`, `func`, `built-in func`, ...
+* `is_int(value)`: returns True if value is an int, False if it is not. Corresponds to `isinstance(value, int)`.
+* `is_float(value)`: returns True if value is a float, False if it is not. Corresponds to `isinstance(value, float)`.
+* `is_num(value)`: returns True if value is a float or an int, False if it is not. Corresponds to `isinstance(value, float) or isinstance(value, int)`.
+* `is_str(value)`: returns True if value is a str, False if it is not. Corresponds to `isinstance(value, str)`.
+* `is_list(value)`: returns True if value is a list, False if it is not. Corresponds to `isinstance(value, list)`.
+* `is_func(value)`: returns True if value is an function, False if it is not. Corresponds to `isinstance(value, BaseFunction)` where `BaseFunction` is function and builtin function.
+* `is_none(value)`: returns True if value is None, False if it is not. Corresponds to `isinstance(value, NoneValue)` or `value is None`.
 
 ## Type conversions
-* `str(value)` : value to string
-* `int(value)` : value to integer
-* `float(value)` : value to float
-* `list(value)` : value to list
+* `str(value)`: value to string
+* `int(value)`: value to integer
+* `float(value)`: value to float
+* `list(value)`: value to list
 
 ## String operators
-* `upper(value)` : Return upper-cased string. e.g. `upper('nougaro')` returns `'NOUGARO'`.
-* `lower(value)` : Return lower-cased string. e.g. `lower('NOUGARO')` returns `'nougaro'`.
-* `split(value, char)` : Return splitted string. e.g. `split('a b c')` returns `['a', 'b', 'c']` ; `split('a b c', 'b')` returns `['a ', ' c']`. `char` is optional.
-* `len(value)` : returns the number of elements in (the lenght of) a list, or the number of chars in a str.
+* `upper(value)`: Return upper-cased string. e.g. `upper('nougaro')` returns `'NOUGARO'`.
+* `lower(value)`: Return lower-cased string. e.g. `lower('NOUGARO')` returns `'nougaro'`.
+* `split(value, char)`: Return splitted string. e.g. `split('a b c')` returns `['a', 'b', 'c']` ; `split('a b c', 'b')` returns `['a ', ' c']`. `char` is optional.
+* `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
 
 ## Lists operators
-* `append(list, value)` : append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
-* `pop(list, index)` : delete value at given index. Returns a list. If the list is a variable, modify the variable.
-* `insert(list, value, index)` : append value at the given index in the list. `index` is optional.
-* `replace(list, value, index)` : replace value at the given index in the list.
-* `extend(list1, list2, remove_duplicates)` : append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable. If `remove_duplicates` is True, removes the list2 elements already in list1 before extending. `remove_duplicates` is an optional argument, but must be a number.
-* `get(list, index)` : returns the element of the list at the given index
-* `max(list, ignore_not_num)` : returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
-* `min(list, ignore_not_num)` : returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default : `False`)
-* `len(value)` : returns the number of elements in (the lenght of) a list, or the number of chars in a str.
+* `append(list, value)`: append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
+* `pop(list, index)`: delete value at given index. Returns a list. If the list is a variable, modify the variable.
+* `insert(list, value, index)`: append value at the given index in the list. `index` is optional.
+* `replace(list, value, index)`: replace value at the given index in the list.
+* `extend(list1, list2, remove_duplicates)`: append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable. If `remove_duplicates` is True, removes the list2 elements already in list1 before extending. `remove_duplicates` is an optional argument, but must be a number.
+* `get(list, index)`: returns the element of the list at the given index
+* `max(list, ignore_not_num)`: returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
+* `min(list, ignore_not_num)`: returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
+* `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
+
+## Liscence
+* `__gpl__(print_in_term)`: if `print_in_term` is `True`, prints the General Public Liscence 3.0 in the terminal. Else, opens it in the default system program. `print_in_term` is optional (default: `False`)
 
 ## Technical
-* `exit(stop_code)` : just quits the interpreter. `stop_code` is optional.
-* `clear()` : clears the screen. Returns None.
-* `void()` : do nothing. Returns None.
-* `run(file_name)` : execute the code in the file `file_name`. `file_name` is a `str`.
-* `example(example_name)` : execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`.
-* `system_call(cmd)` : calls `cmd`. Print the result of the command and return the stop code as str.
+* `exit(stop_code)`: just quits the interpreter. `stop_code` is optional.
+* `clear()`: clears the screen. Returns None.
+* `void()`: do nothing. Returns None.
+* `run(file_name)`: execute the code in the file `file_name`. `file_name` is a `str`.
+* `example(example_name)`: execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`.
+* `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
 
 ## Mathematical functions
 Please refer to [Math module](https://github.com/jd-develop/nougaro/wiki/Math).
