@@ -50,6 +50,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `run(file_name)`: execute the code in the file `file_name`. `file_name` is a `str`.
 * `example(example_name)`: execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`.
 * `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
+* `__is_keyword__(word)`: check if `word` is a valid Nougaro keyword, such as 'import' or 'int'. `word` is a `str`.
 
 ## Mathematical functions
 Please refer to [Math module](https://github.com/jd-develop/nougaro/wiki/Math).
