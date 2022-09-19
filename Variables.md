@@ -1,12 +1,7 @@
 # Definition
 * `var identifier = expr` : identifier is now expr
 * `var identifier = var foo = expr` : identifier and foo are now expr
-* Reserved variable names : 
-  * `null` (0)
-  * `True` (1)
-  * `False` (0)
-  * `None` (a NoneType instance)
-  * `noug_version` (depending the version, str type).
+* Reserved variable names : [read this page](https://github.com/jd-develop/nougaro/wiki/Built-in-variables)
 * A variable definition return the expr given so it can be used in mathematicals operations : `1 + (var foo = 2)` retuns 3
 
 # Edition
@@ -40,11 +35,13 @@ To access to a variable, you can:
 If you don't need anymore a variable, you can delete it with the `del` keyword.
 
 # Types
-There is 4 types :
+There is 5 types :
 * int (integers)
 * float (floats)
 * str ([strings](https://github.com/jd-develop/nougaro/wiki/Strings/))
+* list ([lists](https://github.com/jd-develop/nougaro/wiki/Lists/))
 * NoneType (None)
+* function
 
 # Examples
 * `var foo = var bar = 12`
