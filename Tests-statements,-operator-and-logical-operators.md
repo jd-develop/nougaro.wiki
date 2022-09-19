@@ -50,10 +50,10 @@ Note that the `in` keyword can check if :
 There is one logical operator that isn't here in Python. There is a list :
 | Nougaro   | Python    | Comments                        |
 |-----------|-----------|---------------------------------|
-| and       | and       | logical 'and'                   |
-| or        | or        | logical 'or'                    |
-| xor       | ^         | logical 'exclusive or'          |
-| not       | not       | logical 'not' (inverter)        |
+| and       | and       | boolean 'and'                   |
+| or        | or        | boolean 'or'                    |
+| xor       | ^         | boolean 'exclusive or'          |
+| not       | not       | boolean 'not' (inverter)        |
 
 # Logicals constants
 | Nougaro   | Python    | Comments                        |
