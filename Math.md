@@ -16,6 +16,8 @@ The `math` module is used to do math. To do statistics, use the [`statistics`](h
 * `math_acos(cos)` : calculates arccosine of an cos (result in radians). _cos ∈ [-1, 1]_
 * `math_atan(tan)` : calculates arctangent of an tan (result in radians). _tan ∈ **R**_
 * `math_abs(number)` : calculates absolute value of number. _n ∈ **R**_
+* `math_log(number, base)` : calculates natural logarithm of a number if no base given, or logarithm of a number in the given baser. _n, base ∈ **R**_
+* `math_log2(number)`: same as `math_log(number, 2)`. _n ∈ **R**_
 
 # Constants
 * `math_pi` : [Pi](https://en.wikipedia.org/wiki/Pi). _3.141592653589793_
