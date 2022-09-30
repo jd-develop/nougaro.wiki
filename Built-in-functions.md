@@ -33,7 +33,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `append(list, value)`: append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
 * `pop(list, index)`: delete value at given index. Returns a list. If the list is a variable, modify the variable. If `index` is not given, the last element of the list is popped.
 * `insert(list, value, index)`: append value at the given index in the list. `index` is optional.
-* `replace(list, value, index)`: replace value at the given index in the list.
+* `replace(list, index, value)`: replace value at the given index in the list.
 * `extend(list1, list2, remove_duplicates)`: append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable. If `remove_duplicates` is True, removes the list2 elements already in list1 before extending. `remove_duplicates` is an optional argument, but must be a number.
 * `get(list, index)`: returns the element of the list at the given index
 * `max(list, ignore_not_num)`: returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
@@ -52,6 +52,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
 * `__is_keyword__(word)`: check if `word` is a valid Nougaro keyword, such as 'import' or 'int'. `word` is a `str`.
 * `__does_tok_type_exist__(tok_type)`: check if `tok_type` is a valid Nougaro token type, such as 'EE' or 'BITWISENOT'. `tok_type` is a `str`.
+* `__test__()`: executes the test file for the nougaro interpreter.
 
 ## Mathematical functions
 Please refer to [Math module](https://github.com/jd-develop/nougaro/wiki/Math).
