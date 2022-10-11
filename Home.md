@@ -21,6 +21,9 @@ If you want to learn the language, visit pages following theses steps:
 * [Statistics](https://github.com/jd-develop/nougaro/wiki/Statistics)
 * [Time](https://github.com/jd-develop/nougaro/wiki/Time)
 
+## Write libraries
+Want to write some amazing libs for Nougaro ? Check [this page](https://github.com/jd-develop/nougaro/wiki/Write-libs.md)
+
 Enjoy !
 
 PS: there are some features indev, find them [here](https://github.com/jd-develop/nougaro/wiki/indev-features)
