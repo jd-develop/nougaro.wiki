@@ -15,34 +15,31 @@ Paste this generic code in your file:
 
     YourModuleName is a module that do [...] and [...] and also [...].
 """
+# IMPORTS
+# nougaro modules imports
+from lib_.lib_to_make_libs import *  # useful stuff to make libs.
+# built-in python imports
+# here put the useful python imports your module will need ;)
 ```
 
 ### Lib with constants
-If your lib contains constants, you can imply add them to the code, outside any class.
+If your lib contains constants, you can add them to the code, outside any class.
 
-Please use the statement 
-```python
-from src.values.py2noug import py2noug
-```
-at the top of the file to convert python values to Nougaro values.
+Use `py2noug` function imported from `lib_to_make_libs` to convert Python values to Nougaro values.
 
-Python types that can be converted into Nougaro values are: `str`, `int`, `float`, `list`, `tuple` (converted into list), `None`. Other types will return generic value `Value`, which you can't make anythting with...
+Python types that can be converted into Nougaro values are: `str`, `int`, `float`, `bool` (which is converted to 0 or 1), `list`, `tuple` (converted into list), `None`. Other types will return generic value `Value`, which you can't make anythting with...
 
 Example:
 ```python
-AMAZING_CONSTANT = py2noug(3)
-ANOTHER_AMAZING_CONSTANT = py2noug("Hello world :)")
+AMAZING_CONSTANT = py2noug(3)   # will be Number(3), type 'int'
+ANOTHER_AMAZING_CONSTANT = py2noug("Hello world :)")  # will be String("Hello world :)"), type 'str'
 ```
+
+(py2noug is imported in `lib_to_make_libs`)
 
 ### Lib with functions
 If you want functions in your lib, paste this code in your file (replace the generic names/texts with appropriate things):
 ```python
-# IMPORTS
-# nougaro modules imports
-from lib_.lib_to_make_libs import *
-# built-in python imports
-# here put the useful python imports your module will need ;)
-
 class YourModuleName(Module):
     """ YourModuleName Module """
     def __init__(self, function_name):
@@ -54,7 +51,68 @@ class YourModuleName(Module):
         return self.set_context_and_pos_to_a_copy(copy)
 ```
 
-Then, to add a function, wait until I write the doc or copy other libs ;)
+Then, to add a function, add a method in this class following this syntaxm
+
+```python
+    def execute_your_module_name_functionName(self, context):
+        """ Docstring (optional) """
+        ...
+    
+    execute_your_module_name_functionName.param_names = ['parameter_1', 'parameter2']
+    execute_your_module_name_functionName.optional_params = ['optional_parameter_1']
+    execute_your_module_name_functionName.should_respect_args_number = True
+```
+
+* `param_names` and `optional_params` should be a `list[str]`.
+* `should_respect_args_number` is a bool. It is `True` when the number of given arguments should match with the number of parameters, and `False` if not.
+
+You can then add code in your function.
+
+### Get arguments
+To get the arguuments given by the user in your functions, use
+```python
+    context.symbol_table.get("identifier")
+```
+Replace the identifier by the one you given to the parameter.
+
+### Values
+**WATCH OUT!!** You often have to switch bitween Nougaro and Python values! To convert python to nougaro values, use `py2noug` function. To convert nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
+
+### What to return? Values and errors.
+If you need to do not return anything, just use `return RTResult().success(NoneValue(False))`.
+
+**Return errors**: Oops! It crashed! How to say it to the user under a good form?
+Simply use this syntax:
+```python
+    return RTResult().failure(
+        NameOfTheError(
+            self.pos_start, self.pos_end,
+            "error message.",
+            context
+        )
+    )
+```
+
+You can replace `self` by any Nougaro value, such as your arguments
+
+For example, in the lib `math`:
+```python
+    if value.value < 0:  # we check if the value is greater than (or equal to) 0
+        return RTResult().failure(RTArithmeticError(
+            value.pos_start, value.pos_end,
+            "first argument of built-in module function 'math_sqrt' must be greater than (or equal to) 0.",
+            exec_context
+        ))
+```
+
+All the errors available in a Module:
+* `RunTimeError`: basic run-time error
+* `RTIndexError`: IndexError
+* `RTArithmeticError`: ArithmeticError
+* `RTNotDefinedError`: NotDefinedError
+* `RTTypeError`: TypeError (you give a Number but you need a String)
+* `RTFileNotFoundError`: FileNotFoundError
+* `RTAssertionError`: AssertionError (not useful in libs...)
 
 ## `WHAT_TO_IMPORT` : DO NOT forget that one!!
 When you have finished coding your amazing lib, create the `WHAT_TO_IMPORT` dict. It tells to the Nougaro Interpreter what should be imported and whit which name. Follow this syntax:
@@ -64,6 +122,21 @@ WHAT_TO_IMPORT = {
     "name_of_a_function": YourModuleName('function_name'),
 }
 ```
+
+## Custom errors
+This section is not written yet.
+
+### Example: `RTStatisticsError` in built-in lib `statistics`
+```python
+class RTStatisticsError(RunTimeError):
+    """StatisticsError is an error that can be triggered ONLY via functions in this module."""
+    def __init__(self, pos_start, pos_end, details, context: Context):
+        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="StatisticsError")
+        self.context = context
+```
+
+## Examples
+You can read builtin files stored in `lib_` folder to make you a good idea of what a nice-coded lib is ;)
 
 ## Here you go!
 If you think that your lib is absolutly awesome, you can open a [PR](https://github.com/jd-develop/nougaro/pulls) to submit your idea. The best ideas will be implemented into vanilla Nougaro!
