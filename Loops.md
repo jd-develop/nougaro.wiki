@@ -12,7 +12,7 @@
   end
   ```
 * ```
-  for <identifier> in <list> then
+  for <identifier> in <list|str> then
       <statements>
   end
   ```
@@ -28,7 +28,7 @@
   ```
 * `while <cond> then <statement>`
 * `for <identifier> = <start value> to <end value> (step <step>) then <statement>`
-* `for <identifier> in <list> then <statement>`
+* `for <identifier> in <list|str> then <statement>`
 * `do <statement> then loop while <condition>`
 
 ## Note for `for` loops
@@ -72,3 +72,4 @@ The fist time the loop is executed, the `do` body is executed even if the condit
   then loop while a != 20
   ```
  In the case below, `list_` is equal to `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19]`.
+* example: `examples/reverse_string.noug` (execute with `example("reverse_string")`)
