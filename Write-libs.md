@@ -114,6 +114,16 @@ All the errors available in a Module:
 * `RTFileNotFoundError`: FileNotFoundError
 * `RTAssertionError`: AssertionError (not useful in libs...)
 
+**Return values**: To return a *nougaro* value, use
+```python
+return RTResult().success(value)
+```
+
+To return a *python* value, use
+```python
+return RTResult().success(noug2py(value))
+```
+
 ## `WHAT_TO_IMPORT` : DO NOT forget that one!!
 When you have finished coding your amazing lib, create the `WHAT_TO_IMPORT` dict. It tells to the Nougaro Interpreter what should be imported and whit which name. Follow this syntax:
 ```python
