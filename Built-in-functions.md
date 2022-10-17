@@ -48,7 +48,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `clear()`: clears the screen. Returns None.
 * `void()`: do nothing. Returns None.
 * `run(file_name)`: execute the code in the file `file_name`. `file_name` is a `str`.
-* `example(example_name, return_example_value)`: execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`. `return_example_value` is an `int` (it returns the list value from the example execution if it is `True`). `return_example_value` is optional (default `False` (`0`)).
+* `example(example_name, return_example_value)`: execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`. `return_example_value` is an `int` (it returns the list value from the example execution if it is `True`). `example_name` is optional (default is `example.noug` in Nougaro parent directory). `return_example_value` is optional (default `False` (`0`)).
 * `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
 * `__is_keyword__(word)`: check if `word` is a valid Nougaro keyword, such as 'import' or 'int'. `word` is a `str`.
 * `__does_tok_type_exist__(tok_type)`: check if `tok_type` is a valid Nougaro token type, such as 'EE' or 'BITWISENOT'. `tok_type` is a `str`.
