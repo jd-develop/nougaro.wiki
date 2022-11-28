@@ -76,12 +76,12 @@ To get the arguuments given by the user in your functions, use
 Replace the identifier by the one you given to the parameter.
 
 ### Values
-**WATCH OUT!!** You often have to switch bitween Nougaro and Python values! To convert python to nougaro values, use `py2noug` function. To convert nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
+**WATCH OUT!!** You often have to switch between Nougaro and Python values! To convert python to nougaro values, use `py2noug` function. To convert nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
 
 ### What to return? Values and errors.
-If you need to do not return anything, just use `return RTResult().success(NoneValue(False))`.
+If you don't need to return anything, simply use `return RTResult().success(NoneValue(False))`.
 
-**Return errors**: Oops! It crashed! How to say it to the user under a good form?
+**Return errors**: Oops! It crashed! How to say it to the user under a good shape?
 Simply use this syntax:
 ```python
     return RTResult().failure(
@@ -125,7 +125,7 @@ return RTResult().success(noug2py(value))
 ```
 
 ## `WHAT_TO_IMPORT` : DO NOT forget that one!!
-When you have finished coding your amazing lib, create the `WHAT_TO_IMPORT` dict. It tells to the Nougaro Interpreter what should be imported and whit which name. Follow this syntax:
+When you have finished coding your amazing lib, create the `WHAT_TO_IMPORT` dict. It tells to the Nougaro Interpreter what should be imported and with which name. Follow this syntax:
 ```python
 WHAT_TO_IMPORT = {
     "name_of_a_constant": IDENTIFIER,
@@ -134,7 +134,16 @@ WHAT_TO_IMPORT = {
 ```
 
 ## Custom errors
-This section is not written yet.
+To use a custom error in your code, simply copy-paste this code:
+```python
+class YourErrorName(RunTimeError):
+    """YourErrorName is an error that can be triggered ONLY via functions in this module."""
+    def __init__(self, pos_start, pos_end, details, context: Context):
+        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="YourErrorName")
+        self.context = context
+```
+
+Then, call it like any other errors (like [this](https://github.com/jd-develop/nougaro/wiki/Write-libs#what-to-return-values-and-errors))
 
 ### Example: `RTStatisticsError` in built-in lib `statistics`
 ```python
