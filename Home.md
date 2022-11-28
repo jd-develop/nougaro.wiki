@@ -24,7 +24,7 @@ If you want to learn the language, visit pages following theses steps:
 * [Time](https://github.com/jd-develop/nougaro/wiki/Time)
 
 ## Write libraries
-Want to write some amazing libs for Nougaro ? Check [this page](https://github.com/jd-develop/nougaro/wiki/Write-libs.md)
+Want to write some amazing libs for Nougaro ? Check [this page](https://github.com/jd-develop/nougaro/wiki/Write-libs)
 
 Enjoy !
 
