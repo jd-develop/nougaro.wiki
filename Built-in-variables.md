@@ -1,7 +1,7 @@
 # List of built-in variables
 
 ## Nougaro informations
-* `__noug_version__`: string of the Nougaro version (e.g. "alpha 0.8".)
+* `__noug_version__`: string of the Nougaro version (e.g. "alpha 0.10".)
 * `__python_version__`: string of the Python version (e.g. "3.10.5")
 
 ## OS informations
