@@ -29,6 +29,9 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `split(value, char)`: Return splitted string. e.g. `split('a b c')` returns `['a', 'b', 'c']` ; `split('a b c', 'b')` returns `['a ', ' c']`. `char` is optional.
 * `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
 
+## Number operators
+* `round(number, n_digits)`: Return `number` with `n_digits` decimals. `n_digits` is optional (default: return `int(number)`) and may be negative.
+
 ## Characters and Unicode
 * `ord(c)`: Return an integer representing the Unicode code point of that `c`. `c` is a string with only one character. Ex: `ord('a')` returns `97` and `ord('€')` returns `8364`
 * `chr(i)`: Return the string representing a character whose Unicode code point is the integer `i`. For example, `chr(97)` returns the string `'a'`, while `chr(8364)` returns the `string '€'`.
