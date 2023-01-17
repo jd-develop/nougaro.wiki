@@ -59,7 +59,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
 * `__is_keyword__(word)`: check if `word` is a valid Nougaro keyword, such as 'import' or 'int'. `word` is a `str`.
 * `__is_valid_token_type__(tok_type)`: check if `tok_type` is a valid Nougaro token type, such as 'EE' or 'BITWISENOT'. `tok_type` is a `str`.
-* `__test__()`: executes the test file for the nougaro interpreter.
+* `__test__(should_i_return)`: executes the test file for the nougaro interpreter. `should_i_return` is optional (return the value of the interpreted file).
 
 ## Mathematical functions
 Please refer to [Math module](https://github.com/jd-develop/nougaro/wiki/Math).
