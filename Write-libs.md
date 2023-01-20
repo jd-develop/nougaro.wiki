@@ -1,6 +1,18 @@
 # Write libraries for Nougaro
 You are a Nougaro developer, and you want to write an amazing library to inplement python amazing things in Nougaro? You're at the right place!!
 
+# Write libs in Nougaro
+## Requirements
+You need to know how to code in Nougaro.
+
+## Start coding
+The file should be named "nameofthelib.noug" and be located in the "lib\_" folder in the Nougaro repository.
+
+Simply write all your code. If you want something to be accessible when imported, **use the *`export`* keyword followed by an *identifier***.
+
+You can find examples of built-in modules written in Nougaro in the 'lib\_' folder.
+
+# Write libs in Python
 ## Requirements
 You need to know how to code in Python. Don't worry, that's easy ;)
 
