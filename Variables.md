@@ -38,7 +38,7 @@ You can do the same thing with multiple variables:
 # Access
 To access to a variable, you can:
 * give the identifier: `foo` (returns the value of `foo`)
-* use the special syntax: `foo ? bar ? a ? b` (returns the value of `foo` if it is defined, else the value of `bar`... You can put as much `? identifier` as you want.)
+* use the special syntax: `foo ? bar ? a ? b` (returns the value of `foo` if it is defined, else the value of `bar`... You can put as much `? identifier` as you want.) Then, you can put an expression at the end, such as `2`. In this case, the value returned will be `2` if none of the identifiers are given.
 
 # Deletion
 If you don't need anymore a variable, you can delete it with the `del` keyword.
