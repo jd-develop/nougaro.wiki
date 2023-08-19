@@ -117,7 +117,7 @@ If the user gave you a value with an incorrect type, use:
 ```
 Replace `"first/second/third…"` by the actual index of the argument. If it is the first argument, put `"first"`, et cætera.
 
-You can replace `self` by any Nougaro value, such as your arguments
+You can replace `self` by any Nougaro value, such as your arguments.
 
 For example, in the lib `math`:
 ```python
