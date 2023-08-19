@@ -81,9 +81,9 @@ Then, to add a function, add a method in this class following this syntaxm
 You can then add code in your function.
 
 ### Get arguments
-To get the arguuments given by the user in your functions, use
+To get the arguments given by the user in your functions, use
 ```python
-    context.symbol_table.get("identifier")
+    context.symbol_table.getf("identifier")
 ```
 Replace the identifier by the one you given to the parameter.
 
@@ -105,6 +105,18 @@ Simply use this syntax:
     )
 ```
 
+If the user gave you a value with an incorrect type, use:
+```python
+    return RTResult().failure(
+        RTTypeErrorF(
+            bad_argument.pos_start, bad_argument.pos_end,
+            "first/second/third…", "name of the function", "type that should be found", bad_argument,
+            context
+        )
+    )
+```
+Replace `"first/second/third…"` by the actual index of the argument. If it is the first argument, put `"first"`, et cætera.
+
 You can replace `self` by any Nougaro value, such as your arguments
 
 For example, in the lib `math`:
@@ -112,7 +124,7 @@ For example, in the lib `math`:
     if value.value < 0:  # we check if the value is greater than (or equal to) 0
         return RTResult().failure(RTArithmeticError(
             value.pos_start, value.pos_end,
-            "first argument of built-in module function 'math_sqrt' must be greater than (or equal to) 0.",
+            "first argument of built-in module function 'math.sqrt' must be greater than (or equal to) 0.",
             exec_context
         ))
 ```
@@ -122,7 +134,7 @@ All the errors available in a Module:
 * `RTIndexError`: IndexError
 * `RTArithmeticError`: ArithmeticError
 * `RTNotDefinedError`: NotDefinedError
-* `RTTypeError`: TypeError (you give a Number but you need a String)
+* `RTTypeErrorF`: TypeError (you give a Number but you need a String)
 * `RTFileNotFoundError`: FileNotFoundError
 * `RTAssertionError`: AssertionError (not useful in libs...)
 
