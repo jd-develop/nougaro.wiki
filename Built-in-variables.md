@@ -18,10 +18,15 @@
 print("You use nougaro version " + __noug_version__ + ", interpreted with Python " + __python_version__)
 print("You use " + __os_name__ + " " + __os_release__ + " " + __os_version__)
 ```
-On the Jean Dubois' computer, under Windows 10 21H2, it returns :
+On the Jean Dubois' computer, under Windows 10 21H2, it returns:
 ```
 You use nougaro version alpha 0.8.1, interpreted with Python 3.10.5
 You use Windows 10 10.0.19044
+```
+And under his Linux:
+```
+You use nougaro version beta 0.14, interpreted with Python 3.11.4
+You use Linux 6.2.0-27-generic #28-Ubuntu SMP PREEMPT_DYNAMIC Wed Jul 12 22:39:51 UTC 2023
 ```
 
 Note that this code is in [examples.noug](https://github.com/jd-develop/nougaro/blob/main/example.noug)
