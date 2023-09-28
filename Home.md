@@ -30,3 +30,4 @@ Want to write some amazing libs for Nougaro ? Check [this page](https://github.c
 Enjoy !
 
 PS: there are some features indev, find them [here](https://github.com/jd-develop/nougaro/wiki/indev-features)
+There are also some developer [secret features](https://github.com/jd-develop/nougaro/wiki/secret-features)
