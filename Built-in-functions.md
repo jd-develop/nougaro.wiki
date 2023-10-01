@@ -60,7 +60,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
 * `__is_keyword__(word)`: check if `word` is a valid Nougaro keyword, such as 'import' or 'int'. `word` is a `str`.
 * `__is_valid_token_type__(tok_type)`: check if `tok_type` is a valid Nougaro token type, such as 'EE' or 'BITWISENOT'. `tok_type` is a `str`.
-* `__test__(should_i_return)`: executes the test file for the nougaro interpreter. `should_i_return` is optional (return the value of the interpreted file).
+* `__test__(should_print_ok, should_i_return)`: executes the test file for the nougaro interpreter. `should_print_ok` is optional (prints "OK" each times a test was succesful). `should_i_return` is optional (return the value of the interpreted file).
 * `__py_type__(value)`: returns python string for python’s `type(value)`. As boring as it sounds.
 * `__how_many_lines_of_code__()` let you know how many lines of code there are in Nougaro. Pass `0` as argument to see only the number.
 
