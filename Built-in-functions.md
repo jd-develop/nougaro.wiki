@@ -2,6 +2,8 @@
 ## Basics
 * `print(str)`: prints str in console. Returns None. Example: `print("hello, world!")`.
 * `print_ret(str)`: prints str in console and returns it. Example: `print_ret("hello, world!")`
+* `print_in_red(str)`: prints str in red in console. Returns None. Example: `print_in_red("Error: this error is RED")`.
+* `print_in_red_ret(str)`: prints str in red in console and returns it. Example: `print_in_red_ret("Error: this error is RED and returned")`
 * `input(text_to_display)`: inputs a str. `text_to_display` is optional.
 * `input_int(text_to_display)`: inputs an int. `text_to_display` is optional.
 * `input_num(text_to_display)`: inputs an int or a float. `text_to_display` is optional.
