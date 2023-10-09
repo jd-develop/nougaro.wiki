@@ -2,7 +2,7 @@
 
 The `time` module can be imported with the statement `import time`.
 
-The `time` module is used to sleep for seconds or milliseconds.
+The `time` module is used to sleep for seconds or milliseconds, and to know current time, timezone and system’s epoch.
 
 ## Functions
 * `time.sleep(seconds)`: pauses the program for seconds and do nothing. Returns `None`.
