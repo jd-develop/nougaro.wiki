@@ -9,6 +9,7 @@ If you want to learn the language, visit pages following theses steps:
 * [Strings](https://github.com/jd-develop/nougaro/wiki/Strings)
 * [Tests and logic](https://github.com/jd-develop/nougaro/wiki/Tests-statements,-operator-and-logical-operators)
 * [Functions](https://github.com/jd-develop/nougaro/wiki/Functions)
+* [Classes](https://github.com/jd-develop/nougaro/wiki/Classes)
 * [Built-in functions](https://github.com/jd-develop/nougaro/wiki/Built-in-functions)
 * [Built-in variables](https://github.com/jd-develop/nougaro/wiki/Built-in-variables)
 * [Lists](https://github.com/jd-develop/nougaro/wiki/Lists)
