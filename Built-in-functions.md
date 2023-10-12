@@ -41,7 +41,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 
 ## Lists operators
 * `append(list, value)`: append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
-* `pop(list, index)`: delete value at given index. Returns a list. If the list is a variable, modify the variable. If `index` is not given, the last element of the list is popped.
+* `pop(list, index)`: delete value at given index. Returns the popped element. If the list is a variable, modify the variable. If `index` is not given, the last element of the list is popped.
 * `insert(list, value, index)`: append value at the given index in the list. `index` is optional.
 * `replace(list, index, value)`: replace value at the given index in the list.
 * `extend(list1, list2, remove_duplicates)`: append to list1 the elements of list2. Returns list1. If list1 is a variable, modify the variable. If `remove_duplicates` is True, removes the list2 elements already in list1 before extending. `remove_duplicates` is an optional argument, but must be a number.
