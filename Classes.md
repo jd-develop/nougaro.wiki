@@ -47,8 +47,20 @@ assert instance.b == 11
 
 # Inheritance
 
-*Doesn’t work fine for now, will be fixed in a later version*
+To inherit from another class, use the `class Name(Iherit)` syntax:
+```nougaro
+class ChildOfName(Name)
+    var c = 3
 
+    def set_c(new_value)
+        var this.c = new_value
+    end
+
+    def a_plus_b_plus_c()
+        return this.get_a() + this.b + this.c
+    end
+end
+```
 
 # Example
 ```nougaro
