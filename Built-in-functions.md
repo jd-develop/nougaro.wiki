@@ -31,6 +31,8 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `lower(value)`: Return lower-cased string. e.g. `lower('NOUGARO')` returns `'nougaro'`.
 * `split(value, char)`: Return splitted string. e.g. `split('a b c')` returns `['a', 'b', 'c']` ; `split('a b c', 'b')` returns `['a ', ' c']`. `char` is optional.
 * `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
+* `startswith(value, substring)`: returns True if `value` starts with `substring`. Example: `"nougaro"` starts with `"noug"`, but `"canal du midi"` does not start with `"minimes"`
+* `endswith(value, substring)`: returns True if `value` ends with `substring`. Example: `"nougaro"` ends with `"garo"`, but `"canal du midi"` does not end with `"minimes"`
 
 ## Number operators
 * `round(number, n_digits)`: Return `number` with `n_digits` decimals. `n_digits` is optional (default: return `int(number)`) and may be negative.
