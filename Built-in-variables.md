@@ -6,7 +6,7 @@
 * `__noug_dir__`: string of the absolute path of the directory where shell.(py/exe) is located. May be used with file I/O `read` and `write` statements
 
 ## OS informations
-* `__os_name__` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" -for MacOS-, "Java" -for Jython-...)
+* `__os_name__` : name of the Operating System (e.g. "Windows", "Linux", "Darwin" –&nbsp;for macOS&nbsp;–, "Java" –&nbsp;for Jython&nbsp;–, …)
 * `__os_release__` : release of the OS (e.g. "10" for Windows 10, "Vista" for Windows Vista.)
 * `__os_version__` : version of the OS (e.g. "10.0.19044" for Windows 10 build 19044.)
 
