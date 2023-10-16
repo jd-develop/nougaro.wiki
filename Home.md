@@ -17,6 +17,8 @@ If you want to learn the language, visit pages following theses steps:
 * [Files](https://github.com/jd-develop/nougaro/wiki/Files)
 
 ## Modules
+* [Basic module doc](https://github.com/jd-develop/nougaro/wiki/Basic-module-doc)
+### Modules list:
 * [Debug](https://github.com/jd-develop/nougaro/wiki/Debug)
 * Hello (just prints "Hello, world!" when imported)
 * [Lorem](https://github.com/jd-develop/nougaro/wiki/Lorem)

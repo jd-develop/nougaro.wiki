@@ -9,6 +9,7 @@ You need to know how to code in Nougaro.
 The file should be named "nameofthelib.noug" and be located in the "lib\_" folder in the Nougaro repository.
 
 Simply write all your code. If you want something to be accessible when imported, **use the *`export`* keyword followed by an *identifier***.
+If you want the variable to be exported with another name, use `export identifier as name`.
 
 You can find examples of built-in modules written in Nougaro in the 'lib\_' folder.
 
@@ -98,24 +99,20 @@ If you don't need to return anything, simply use `return RTResult().success(None
 **Return errors**: Oops! It crashed! How to say it to the user under a good shape?
 Simply use this syntax:
 ```python
-    return RTResult().failure(
-        NameOfTheError(
-            self.pos_start, self.pos_end,
-            "error message.",
-            context
-        )
-    )
+    return RTResult().failure(NameOfTheError(
+        self.pos_start, self.pos_end,
+        "error message.",
+        context
+    ))
 ```
 
 If the user gave you a value with an incorrect type, use:
 ```python
-    return RTResult().failure(
-        RTTypeErrorF(
-            bad_argument.pos_start, bad_argument.pos_end,
-            "first/second/third…", "name of the function", "type that should be found", bad_argument,
-            context
-        )
-    )
+    return RTResult().failure(RTTypeErrorF(
+        bad_argument.pos_start, bad_argument.pos_end,
+        "first/second/third…", "name of the function", "type that should be found", bad_argument,
+        context
+    ))
 ```
 Replace `"first/second/third…"` by the actual index of the argument. If it is the first argument, put `"first"`, et cætera.
 
