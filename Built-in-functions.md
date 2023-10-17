@@ -51,7 +51,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `max(list, ignore_not_num)`: returns the maximum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
 * `min(list, ignore_not_num)`: returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
 * `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
-* `reverse(value)`: reverse list `value` by reference and returns the result. Example: `reverse([1, 2, 3])` is `[3, 2, 1]`
+* `reverse(value)`: reverse list or string `value` by reference and returns the result. Example: `reverse([1, 2, 3])` is `[3, 2, 1]`.
 * `sort(value, mode)`: sorts list `value` according to mode `mode`. Available modes are: `timsort` (default), `stalin` and `sleep`. `mode` is optional (default: `"timsort"`)
 
 ## License
