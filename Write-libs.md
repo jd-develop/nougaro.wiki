@@ -8,8 +8,8 @@ You need to know how to code in Nougaro.
 ## Start coding
 The file should be named "nameofthelib.noug" and be located in the "lib\_" folder in the Nougaro repository.
 
-Simply write all your code. If you want something to be accessible when imported, **use the *`export`* keyword followed by an *identifier***.
-If you want the variable to be exported with another name, use `export identifier as name`.
+Simply write all your code. If you want something to be accessible when imported, **use this syntax:**:
+* `export (any expression) as identifier`
 
 You can find examples of built-in modules written in Nougaro in the 'lib\_' folder.
 
