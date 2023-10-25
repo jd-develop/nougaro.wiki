@@ -1,5 +1,17 @@
 # List of built-in variables
 
+## Useful ones
+### `__args__`
+*Note: this has been or will be added in nougaro 0.16.0 beta*
+
+List of the command line arguments (type string).
+
+Examples (assuming your nougaro command is `noug`):
+* `noug -c "print(__args__)" -t d 78876876 -v tth` prints `["-c", "-t", "d", "78876876", "-v", "tth"]`
+* `noug examples/args.noug -t d 78876876 -v tth` prints `["examples/args.noug", "-t", "d", "78876876", "-v", "tth"]` (check out the contents of args.noug)
+* `noug -c "print(__args__)"` prints `["-c"]`
+* entering the shell then entering `print(__args__)` prints `[]`
+
 ## Nougaro informations
 * `__noug_version__`: string of the Nougaro version (e.g. "beta 0.14".)
 * `__python_version__`: string of the Python version (e.g. "3.10.5")
