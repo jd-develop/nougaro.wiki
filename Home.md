@@ -23,6 +23,7 @@ If you want to learn the language, visit pages following theses steps:
 * Hello (just prints "Hello, world!" when imported)
 * [Lorem](https://github.com/jd-develop/nougaro/wiki/Lorem)
 * [Math](https://github.com/jd-develop/nougaro/wiki/Math)
+* [Noug Version](https://github.com/jd-develop/nougaro/wiki/noug_version)
 * [Random](https://github.com/jd-develop/nougaro/wiki/Random)
 * [Statistics](https://github.com/jd-develop/nougaro/wiki/Statistics)
 * [Time](https://github.com/jd-develop/nougaro/wiki/Time)

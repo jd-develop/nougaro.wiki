@@ -13,7 +13,7 @@ Examples (assuming your nougaro command is `noug`):
 * entering the shell then entering `print(__args__)` prints `[]`
 
 ## Nougaro informations
-* `__noug_version__`: string of the Nougaro version (e.g. "beta 0.14".)
+* `__noug_version__`: string of the Nougaro version (e.g. "0.15.0-beta".) You can use the [`noug_version`](https://github.com/jd-develop/nougaro/wiki/noug_version) lib to have better informations.
 * `__python_version__`: string of the Python version (e.g. "3.10.5")
 * `__noug_dir__`: string of the absolute path of the directory where shell.(py/exe) is located. May be used with file I/O `read` and `write` statements
 
