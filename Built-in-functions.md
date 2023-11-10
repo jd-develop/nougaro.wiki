@@ -64,6 +64,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `run(file_name)`: execute the code in the file `file_name`. `file_name` is a `str`.
 * `example(example_name, return_example_value)`: execute the code in the file `examples/(example_name).noug`. `example_name` is a `str`. `return_example_value` is an `int` (it returns the list value from the example execution if it is `True`). `example_name` is optional (default is `example.noug` in Nougaro parent directory). `return_example_value` is optional (default `False` (`0`)).
 * `system_call(cmd)`: calls `cmd`. Print the result of the command and return the stop code as str.
+* `__python__(sourcce)`: runs python’s `eval(source)`. `source` is a str.
 * `__is_keyword__(word)`: check if `word` is a valid Nougaro keyword, such as 'import' or 'int'. `word` is a `str`.
 * `__is_valid_token_type__(tok_type)`: check if `tok_type` is a valid Nougaro token type, such as 'EE' or 'BITWISENOT'. `tok_type` is a `str`.
 * `__test__(should_print_ok, should_i_return)`: executes the test file for the nougaro interpreter. `should_print_ok` is optional (prints "OK" each times a test was succesful). `should_i_return` is optional (return the value of the interpreted file).
