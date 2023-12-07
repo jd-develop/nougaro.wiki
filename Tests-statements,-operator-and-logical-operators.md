@@ -43,7 +43,7 @@ They are exactly same as Python ones :
 | in        | in        | check if a value is in another  |
 
 Note that the `in` keyword can check if :
-* `int`, `str` or `NoneValue` is in another `str`
+* `int`, `float`, `str`, `list` or `NoneValue` is in another `str`
 * any value is in a `list`
 
 # Logical operators
