@@ -15,6 +15,9 @@ Simply write all your code. If you want something to be accessible when imported
 You can find examples of built-in modules written in Nougaro in the 'lib\_' folder.
 
 # Write libs in Python
+## Disclaimer
+Everything changed in 0.16.1-beta.
+
 ## Requirements
 You need to know how to code in Python. Don't worry, that's easy ;)
 
@@ -54,10 +57,12 @@ ANOTHER_AMAZING_CONSTANT = py2noug("Hello world :)")  # will be String("Hello wo
 ### Lib with functions
 If you want functions in your lib, paste this code in your file (replace the generic names/texts with appropriate things):
 ```python
-class YourModuleName(Module):
+class YourModuleName(ModuleFunction):
     """ YourModuleName Module """
-    def __init__(self, function_name):
-        super().__init__("your_module_name", function_name, "https://link_to_report_bugs.com (not required)")
+    functions: dict[str, builtin_function_dict] = {}
+
+    def __init__(self, function_name: str):
+        super().__init__("your_module_name", function_name, "https://link_to_report_bugs.com (not required)", functions=self.functions)
 
     def copy(self):
         """Return a copy of self"""
@@ -68,16 +73,24 @@ class YourModuleName(Module):
 Then, to add a function, add a method in this class following this syntaxm
 
 ```python
-    def execute_your_module_name_functionName(self, context):
+    def execute_function_name(self, context):
         """ Docstring (optional) """
+        assert context.symbol_table is not None
         ...
     
-    execute_your_module_name_functionName.param_names = ['parameter_1', 'parameter2']
-    execute_your_module_name_functionName.optional_params = ['optional_parameter_1']
-    execute_your_module_name_functionName.should_respect_args_number = True
+    functions["function_name"] = {
+        "function": execute_function_name,
+        "param_names": ["parameter_1", "parameter_2"],
+        "optional_params": ["optional_parameter_1"],
+        "should_respect_args_number": True,
+        # The two following values are used internally.
+        # They are not documented, don’t set them to True except if you know what you’re doing.
+        "run_noug_dir_work_dir": False,
+        "noug_dir": False
+    }
 ```
 
-* `param_names` and `optional_params` should be a `list[str]`.
+* keys `param_names` and `optional_params` should be of type `list[str]`.
 * `should_respect_args_number` is a bool. It is `True` when the number of given arguments should match with the number of parameters, and `False` if not.
 
 You can then add code in your function.
@@ -89,7 +102,9 @@ To get the arguments given by the user in your functions, use
 ```
 Replace the identifier by the one you given to the parameter.
 
-Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (This method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want)
+If your parameter is optional and that the user didn’t specified it, the default value is `None`.
+
+Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters.)
 
 ### Values
 **WATCH OUT!!** You often have to switch between Nougaro and Python values! To convert python to nougaro values, use `py2noug` function. To convert nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
@@ -115,18 +130,20 @@ If the user gave you a value with an incorrect type, use:
         context
     ))
 ```
-Replace `"first/second/third…"` by the actual index of the argument. If it is the first argument, put `"first"`, et cætera.
+Replace `"first/second/third…"` by the actual index of the argument. If it is the first argument, put `"first"`, et cætera. The error will print, for instance, `second argument of builtin function 'name of the function' should be 'type that should be found', not 'type of (bad_argument)'.`
 
 You can replace `self` by any Nougaro value, such as your arguments.
 
 For example, in the lib `math`:
 ```python
     if value.value < 0:  # we check if the value is greater than (or equal to) 0
-        return RTResult().failure(RTArithmeticError(
-            value.pos_start, value.pos_end,
-            "first argument of built-in module function 'math.sqrt' must be greater than (or equal to) 0.",
-            exec_context
-        ))
+            assert value.pos_start is not None
+            assert value.pos_end is not None
+            return RTResult().failure(RTArithmeticError(
+                value.pos_start, value.pos_end,
+                "first argument of the built-in function 'math.sqrt' must be greater than (or equal to) 0.",
+                exec_context, "lib_.math_.Math.execute_math_sqrt"
+            ))
 ```
 
 All the errors available in a Module:
@@ -138,7 +155,7 @@ All the errors available in a Module:
 * `RTFileNotFoundError`: FileNotFoundError
 * `RTAssertionError`: AssertionError (not useful in libs...)
 
-**Return values**: To return a *nougaro* value, use
+**Return values**: To return a *Nougaro* value, use
 ```python
 return RTResult().success(value)
 ```
@@ -156,25 +173,65 @@ WHAT_TO_IMPORT = {
     "name_of_a_function": YourModuleName('function_name'),
 }
 ```
+The function name is what you specified as the key of the `functions` dictionnary.
 
 ## Custom errors
 To use a custom error in your code, simply copy-paste this code:
 ```python
 class YourErrorName(RunTimeError):
     """YourErrorName is an error that can be triggered ONLY via functions in this module."""
-    def __init__(self, pos_start, pos_end, details, context: Context):
-        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="YourErrorName")
+    def __init__(self, pos_start: Position, pos_end: Position, details: str, context: Context, origin_file: str = "lib_.(nameofthelib)_"):
+        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="YourErrorName", onigin_file=origin_file)
         self.context = context
 ```
 
 Then, call it like any other errors (like [this](https://github.com/jd-develop/nougaro/wiki/Write-libs#what-to-return-values-and-errors))
 
+Note: `origin_file` is used for debugging. To trigger it, you can run:
+
+```nougaroshell
+
+nougaro> import debug;debug.enable()
+DEBUG mode is now ENABLED.
+[<module debug>, None]
+nougaro> (anything that throws an error)
+```
+
+Example:
+
+```nougaroshell
+nougaro> import debug;debug.enable()
+DEBUG mode is now ENABLED.
+[<module debug>, None]
+nougaro> thisisnotdefined
+[identifier:"thisisnotdefined", end of file]
+list:[(bin_op_comp:([var_access:[identifier:"thisisnotdefined"](False)]), False)]
+(from src.runtime.interpreter.Interpreter.visit_VarAccessNode)
+Traceback (most recent call last):
+ In file <stdin>, line 1, in <program>:
+
+	thisisnotdefined
+ 	^^^^^^^^^^^^^^^^
+ NotDefinedError: name 'thisisnotdefined' is not defined. Did you mean 'is_none'?
+nougaro> this is a syntax error
+[identifier:"this", identifier:"is", identifier:"a", identifier:"syntax", identifier:"error", end of file]
+(from src.parser.parser.Parser.parse)
+In file <stdin>, line 1 : 
+	this is a syntax error
+ 	     ^^
+ InvalidSyntaxError: invalid syntax.
+nougaro>
+```
+
+Here, `origin_file` is `src.runtime.interpreter.Interpreter.visit_VarAccessNode` and `src.parser.parser.Parser.parse`.
+
 ### Example: `RTStatisticsError` in built-in lib `statistics`
 ```python
 class RTStatisticsError(RunTimeError):
     """StatisticsError is an error that can be triggered ONLY via functions in this module."""
-    def __init__(self, pos_start, pos_end, details, context: Context):
-        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="StatisticsError")
+    def __init__(self, pos_start: Position, pos_end: Position, details: str, context: Context, origin_file: str = "lib_.statistics_"):
+        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="StatisticsError",
+                         origin_file=origin_file)
         self.context = context
 ```
 
@@ -182,4 +239,4 @@ class RTStatisticsError(RunTimeError):
 You can read builtin files stored in `lib_` folder to make you a good idea of what a nice-coded lib is ;)
 
 ## Here you go!
-If you think that your lib is absolutly awesome, you can open a [PR](https://github.com/jd-develop/nougaro/pulls) to submit your idea. The best ideas will be implemented into vanilla Nougaro!
+If you think that your lib is absolutly awesome, you can open a [PR](https://github.com/jd-develop/nougaro/pulls) to submit your idea. The best ideas will be implemented into vanilla Nougaro! If you think that this document is incomplete, that it didn’t help you, or just to find some help, open an [issue](https://github.com/jd-develop/nougaro/issues/new).
