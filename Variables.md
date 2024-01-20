@@ -74,10 +74,10 @@ nougaro> var a = 1
 1
 nougaro> del a
 nougaro> del a
-Traceback (more recent call last) :
- In file <stdin>, line 1, in <program> :
+Traceback (more recent call last):
+ In file <stdin>, line 1, in <program>:
 
   del a
       ^
- NotDefinedError : a is not defined.
+ NotDefinedError: a is not defined.
 ```

@@ -39,7 +39,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 
 ## Characters and Unicode
 * `ord(c)`: Return an integer representing the Unicode code point of that `c`. `c` is a string with only one character. Ex: `ord('a')` returns `97` and `ord('€')` returns `8364`
-* `chr(i)`: Return the string representing a character whose Unicode code point is the integer `i`. For example, `chr(97)` returns the string `'a'`, while `chr(8364)` returns the `string '€'`.
+* `chr(i)`: Return the string representing a character whose Unicode code point is the integer `i`. For example, `chr(97)` returns the string `'a'`, and `chr(8364)` returns the string `'€'`.
 
 ## Lists operators
 * `append(list, value)`: append value at the end of the list. Returns a list. If the list is a variable, modify the variable.
@@ -60,6 +60,9 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 
 ## License
 * `__gpl__(print_in_term)`: if `print_in_term` is `True`, prints the General Public Liscence 3.0 in the terminal. Else, opens it in the default system program. `print_in_term` is optional (default: `False`)
+
+## Files
+* `path_exists(path)`: return `True` (`1`) if the path exists, `False` (`0`) if not.
 
 ## Technical
 * `exit(stop_code)`: just quits the interpreter. `stop_code` is optional.
