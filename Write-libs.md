@@ -104,7 +104,7 @@ Replace the identifier by the one you given to the parameter.
 
 If your parameter is optional and that the user didn’t specified it, the default value is `None`.
 
-Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters.)
+Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters. The corresponding issue is [#10](https://github.com/jd-develop/nougaro/issues/10).)
 
 ### Values
 **WATCH OUT!!** You often have to switch between Nougaro and Python values! To convert python to nougaro values, use `py2noug` function. To convert nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
