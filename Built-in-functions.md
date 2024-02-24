@@ -4,6 +4,8 @@
 * `print_ret(str)`: prints str in console and returns it. Example: `print_ret("hello, world!")`
 * `print_in_red(str)`: prints str in red in console. Returns None. Example: `print_in_red("Error: this error is RED")`.
 * `print_in_red_ret(str)`: prints str in red in console and returns it. Example: `print_in_red_ret("Error: this error is RED and returned")`
+* `print_in_green(str)`: prints str in green in console. Returns None. Example: `print_in_green("Info: this info is GREEN")`.
+* `print_in_green_ret(str)`: prints str in green in console and returns it. Example: `print_in_green_ret("Info: this info is GREEN and returned")`
 * `input(text_to_display)`: inputs a str. `text_to_display` is optional.
 * `input_int(text_to_display)`: inputs an int. `text_to_display` is optional.
 * `input_num(text_to_display)`: inputs an int or a float. `text_to_display` is optional.
