@@ -54,11 +54,12 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
 * `min(list, ignore_not_num)`: returns the minimum element of the list. Ignore other than numbers if `ignore_not_num` is `True`. `ignore_not_num` is optional (default: `False`)
 * `len(value)`: returns the number of elements in (the lenght of) a list, or the number of chars in a str.
 * `reverse(value)`: reverse list or string `value` by reference and returns the result. Example: `reverse([1, 2, 3])` is `[3, 2, 1]`.
-* `sort(value, mode)`: sorts list `value` according to mode `mode`. Available modes are: `timsort` (default), `stalin`, `sleep` and `miracle`. `mode` is optional (default: `"timsort"`)
+* `sort(value, mode)`: sorts list `value` according to mode `mode`. Available modes are: `timsort` (default), `stalin`, `sleep`, `miracle` and `panic`. `mode` is optional (default: `"timsort"`)
   * `timsort` is Python’s default algorithm
   * `stalin` sends to gulag values that are not sorted (i.e. pop them from the list). Example: `[1, 4, 3, 7, 6, 10, 2, 5, 23]` will be sorted as `[1, 4, 7, 10, 23]`.
   * `sleep`sort take only a list of integers. It starts as many threads as elements in the list, and each thread waits for as much seconds as the element. For instance, when the list `[5, 2, 3, 0]` is passed in sleepsort, it starts by launching 4 threads that wait for 5, 2, 3 and 0 seconds. When a thread finishes to wait, it append its element to the list. Use the mode `sleep-verbose` to see what’s happening.
   * `miracle`sort literally waits for a miracle. It checks if the list is sorted, and if it is not, it checks again. If a cosmic ray (or another miracle) flips the right bits in your RAM so the list is sorted, miraclesort will return the sorted list.
+  * `panic`sort checks if the list is sorted. If so, it returns it. If the list is not sorted, this causes a segfault.
 
 ## License
 * `__gpl__(print_in_term)`: if `print_in_term` is `True`, prints the General Public Liscence 3.0 in the terminal. Else, opens it in the default system program. `print_in_term` is optional (default: `False`)
