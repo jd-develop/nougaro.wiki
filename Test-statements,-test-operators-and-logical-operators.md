@@ -1,6 +1,6 @@
 # Statements
 ## List
-There is the list of statements in Nougaro :
+There is the list of test statements in Nougaro :
 
 | Nougaro   | Python    |
 |-----------|-----------|
