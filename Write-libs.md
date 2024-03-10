@@ -126,7 +126,7 @@ If the user gave you a value with an incorrect type, use:
 ```python
     return RTResult().failure(RTTypeErrorF(
         bad_argument.pos_start, bad_argument.pos_end,
-        "first/second/third…", "name of the function", "type that should be found", bad_argument,
+        "first/second/third…", "name of the module.name of the function", "type that should be found", bad_argument,
         context
     ))
 ```
