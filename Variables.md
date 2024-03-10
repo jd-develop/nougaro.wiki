@@ -47,17 +47,20 @@ To access to a variable, you can:
 If you don't need anymore a variable, you can delete it with the `del` keyword.
 
 # Types
-There is 5 types :
+Nougaro is a dynamic-typed language. Examples of types:
 * int (integers)
 * float (floats)
 * str ([strings](https://github.com/jd-develop/nougaro/wiki/Strings/))
 * list ([lists](https://github.com/jd-develop/nougaro/wiki/Lists/))
 * NoneType (None)
 * function
+* module
+* object
+* …
 
 # Examples
 * `var foo = var bar = 12`
-* `while var foo = bar - 1 then var bar = bar - 1`
+* `while var foo = bar - 1 then var bar -= 1`
 
 ## Example for deletion
 
