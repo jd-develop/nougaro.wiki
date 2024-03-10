@@ -1,8 +1,8 @@
 # Definition
-* `var identifier = expr` : identifier is now expr
-* `var identifier = var foo = expr` : identifier and foo are now expr
-* Reserved variable names : [read this page](https://github.com/jd-develop/nougaro/wiki/Built-in-variables)
-* A variable definition return the expr given so it can be used in mathematicals operations : `1 + (var foo = 2)` retuns 3
+* `var identifier = expr`: identifier is now expr
+* `var identifier = var foo = expr`: identifier and foo are now expr
+* Reserved variable names: there is no reserved variable name.
+* A variable definition return the expr given so it can be used in mathematicals operations: `1 + (var foo = 2)` retuns 3
 
 # Multiple definitions
 * You can do `var a, b = 1, 2`
