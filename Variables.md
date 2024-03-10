@@ -35,7 +35,7 @@ You can edit variables by multiple ways:
 # Multiple edits
 You can do the same thing with multiple variables:
 * `var a, b += 1, 2`: same as `var a += 1 ; var b += 2`
-* `var a, b ++`: same as `var a, b += 1`
+* `var a, b ++`: same as `var a, b += 1, 1`
 * `var a, b //= b, a`: same as `var c = a ; var a //= b ; var b //= c ; del c`
 
 # Access
