@@ -23,5 +23,7 @@ The `math` module is used to do math. To do statistics, use the [`statistics`](h
 
 # Constants
 * `math.pi`: [Pi](https://en.wikipedia.org/wiki/Pi). $3.141592653589793$
+* `math.tau`: [Tau](https://tauday.com/). $6.283185307179586$
 * `math.sqrt_pi`: square root of pi (`math.sqrt(math.pi)`). $1.7724538509055159$
+* `math.sqrt_tau`: square root of tau (`math.sqrt(math.tau)`). $2.5066282746310002$
 * `math.e`: [Euler's number](https://en.wikipedia.org/wiki/E_(mathematical_constant)). $2.718281828459045$
