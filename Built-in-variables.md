@@ -2,11 +2,11 @@
 
 ## Useful ones
 ### `__args__`
-*Note: this has been or will be added in nougaro 0.16.0 beta*
+*Note: this has been added in Nougaro 0.16.0 beta*
 
 List of the command line arguments (type string).
 
-Examples (assuming your nougaro command is `noug`):
+Examples (assuming your Nougaro command is `noug`):
 * `noug -c "print(__args__)" -t d 78876876 -v tth` prints `["-c", "-t", "d", "78876876", "-v", "tth"]`
 * `noug examples/args.noug -t d 78876876 -v tth` prints `["examples/args.noug", "-t", "d", "78876876", "-v", "tth"]` (check out the contents of args.noug)
 * `noug -c "print(__args__)"` prints `["-c"]`
@@ -14,6 +14,8 @@ Examples (assuming your nougaro command is `noug`):
 
 ## Nougaro informations
 * `__noug_version__`: string of the Nougaro version (e.g. "0.15.0-beta".) You can use the [`noug_version`](https://github.com/jd-develop/nougaro/wiki/noug_version) lib to have better informations.
+* `__data_version__`: the Nougaro data version, an internal version keeping track of changes in the config file directory structure
+* `__version_id__`: an ID increased at least once per version
 * `__python_version__`: string of the Python version (e.g. "3.10.5")
 * `__noug_dir__`: string of the absolute path of the directory where shell.(py/exe) is located. May be used with file I/O `read` and `write` statements
 
@@ -27,12 +29,12 @@ Examples (assuming your nougaro command is `noug`):
 
 # Examples
 ```
-print("You use nougaro version " + __noug_version__ + ", interpreted with Python " + __python_version__)
+print("You use Nougaro version " + __noug_version__ + ", interpreted with Python " + __python_version__)
 print("You use " + __os_name__ + " " + __os_release__ + " " + __os_version__)
 ```
 On the Jean Dubois' computer, under Windows 10 21H2, it returns:
 ```
-You use nougaro version alpha 0.8.1, interpreted with Python 3.10.5
+You use Nougaro version alpha 0.8.1, interpreted with Python 3.10.5
 You use Windows 10 10.0.19044
 ```
 And under his Linux:
