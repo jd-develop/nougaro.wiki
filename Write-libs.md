@@ -15,8 +15,8 @@ Simply write all your code. If you want something to be accessible when imported
 You can find examples of built-in modules written in Nougaro in the 'lib\_' folder.
 
 # Write libs in Python
-## Disclaimer
-Everything changed in 0.16.1-beta.
+> [!WARNING]
+> Everything changed in 0.16.0-beta
 
 ## Requirements
 You need to know how to code in Python. Don't worry, that's easy ;)
