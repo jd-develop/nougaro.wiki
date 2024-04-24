@@ -6,13 +6,13 @@ You are a Nougaro developer, and you want to write an amazing library to inpleme
 You need to know how to code in Nougaro.
 
 ## Start coding
-The file should be named "nameofthelib.noug" and be located in the "lib\_" folder in the Nougaro repository.
+The file should be named `nameofthelib.noug` and be located in the `lib_` folder in the Nougaro repository.
 
 Simply write all your code. If you want something to be accessible when imported, **use one of those syntaxes:**:
 * `export identifier (as identifier)`
 * `export (any expression) as identifier`
 
-You can find examples of built-in modules written in Nougaro in the 'lib\_' folder.
+You can find examples of built-in modules written in Nougaro in the `lib_` folder.
 
 # Write libs in Python
 > [!WARNING]
@@ -22,8 +22,8 @@ You can find examples of built-in modules written in Nougaro in the 'lib\_' fold
 You need to know how to code in Python. Don't worry, that's easy ;)
 
 ## Start coding
-The file should be named "nameofthelib\_.py" (the "\_" is VERY important!!)
-The file will be placed in the 'lib\_' folder in the Nougaro repository.
+The file should be named `nameofthelib_.py` (the “\_” is VERY important!!)
+The file will be placed in the `lib_` folder in the Nougaro repository.
 
 Paste this generic code in your file:
 ```python
@@ -44,7 +44,7 @@ If your lib contains constants, you can add them to the code, outside any class.
 
 Use `py2noug` function imported from `lib_to_make_libs` to convert Python values to Nougaro values.
 
-Python types that can be converted into Nougaro values are: `str`, `int`, `float`, `bool` (which is converted to 0 or 1), `list`, `tuple` (converted into list), `None`. Other types will return generic value `Value`, which you can't make anythting with...
+Python types that can be converted into Nougaro values are: `str`, `int`, `float`, `bool` (which is converted to 0 or 1), `list`, `tuple` (converted into list), `None`. Other types will return generic value `Value`, which you can't make anything with...
 
 Example:
 ```python
@@ -70,7 +70,7 @@ class YourModuleName(ModuleFunction):
         return self.set_context_and_pos_to_a_copy(copy)
 ```
 
-Then, to add a function, add a method in this class following this syntaxm
+Then, to add a function, add a method in this class following this syntax:
 
 ```python
     def execute_function_name(self, context):
@@ -107,7 +107,7 @@ If your parameter is optional and that the user didn’t specified it, the defau
 Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters. The corresponding issue is [#10](https://github.com/jd-develop/nougaro/issues/10).)
 
 ### Values
-**WATCH OUT!!** You often have to switch between Nougaro and Python values! To convert python to nougaro values, use `py2noug` function. To convert nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
+**WATCH OUT!!** You often have to switch between Nougaro and Python values! To convert python to Nougaro values, use `py2noug` function. To convert Nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
 
 ### What to return? Values and errors.
 If you don't need to return anything, simply use `return RTResult().success(NoneValue(False))`.
@@ -160,7 +160,7 @@ All the errors available in a Module:
 return RTResult().success(value)
 ```
 
-To return a *python* value, use
+To return a *Python* value, use
 ```python
 return RTResult().success(noug2py(value))
 ```
@@ -173,7 +173,7 @@ WHAT_TO_IMPORT = {
     "name_of_a_function": YourModuleName('function_name'),
 }
 ```
-The function name is what you specified as the key of the `functions` dictionnary.
+The function name is what you specified as the key of the `functions` dictionary.
 
 ## Custom errors
 To use a custom error in your code, simply copy-paste this code:
@@ -181,7 +181,7 @@ To use a custom error in your code, simply copy-paste this code:
 class YourErrorName(RunTimeError):
     """YourErrorName is an error that can be triggered ONLY via functions in this module."""
     def __init__(self, pos_start: Position, pos_end: Position, details: str, context: Context, origin_file: str = "lib_.(nameofthelib)_"):
-        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="YourErrorName", onigin_file=origin_file)
+        super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="YourErrorName", origin_file=origin_file)
         self.context = context
 ```
 
@@ -239,4 +239,4 @@ class RTStatisticsError(RunTimeError):
 You can read builtin files stored in `lib_` folder to make you a good idea of what a nice-coded lib is ;)
 
 ## Here you go!
-If you think that your lib is absolutly awesome, you can open a [PR](https://github.com/jd-develop/nougaro/pulls) to submit your idea. The best ideas will be implemented into vanilla Nougaro! If you think that this document is incomplete, that it didn’t help you, or just to find some help, open an [issue](https://github.com/jd-develop/nougaro/issues/new).
+If you think that your lib is absolutely awesome, you can open a [PR](https://github.com/jd-develop/nougaro/pulls) to submit your idea. The best ideas will be implemented into vanilla Nougaro! If you think that this document is incomplete, that it didn’t help you, or just to find some help, open an [issue](https://github.com/jd-develop/nougaro/issues/new).
