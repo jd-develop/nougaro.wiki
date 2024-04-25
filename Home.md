@@ -29,6 +29,7 @@ If you want to learn the language, visit pages following theses steps:
 * [Statistics](https://github.com/jd-develop/nougaro/wiki/Statistics)
 * [Time](https://github.com/jd-develop/nougaro/wiki/Time)
 * [Unicodedata](https://github.com/jd-develop/nougaro/wiki/Unicodedata)
+* [Webbrowser](https://github.com/jd-develop/nougaro/wiki/Webbrowser)
 
 ## Write libraries
 Want to write some amazing libs for Nougaro ? Check [this page](https://github.com/jd-develop/nougaro/wiki/Write-libs)
