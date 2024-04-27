@@ -6,7 +6,7 @@ The `math` module is used to do math. To do statistics, use the [`statistics`](h
 
 # Functions
 * `math.sqrt(number)`: calculates the square root of a number n. $n \in \mathbb{R}_+$
-* `math.isqrt(number)`: calculates the integer square root of a number n. $n \in \mathbb{N}_+$
+* `math.isqrt(number)`: calculates the integer square root of a number n. $n \in \mathbb{N}$
 * `math.root(number, k)`: calculates the k root of a number n. $n \in \mathbb{R}_+, k \in \mathbb{R}$
 * `math.iroot(number, k)`: calculates the k root of a number n. $n \in \mathbb{R}_+, k \in \mathbb{R}$
 * `math.degrees(angle)`: transform a radian angle to a degree angle. $angle \in \mathbb{R}$
@@ -20,6 +20,7 @@ The `math` module is used to do math. To do statistics, use the [`statistics`](h
 * `math.abs(number)`: calculates absolute value of number. $n \in \mathbb{R}$
 * `math.log(number, base)`: calculates natural logarithm of a number if no base given, or logarithm of a number in the given baser. $n, base \in \mathbb{R}$
 * `math.log2(number)`: same as `math.log(number, 2)`. $n \in \mathbb{R}$
+* `math.factorial(number)` (new in 0.19.0-beta): calculates the [factorial](https://en.wikipedia.org/wiki/Factorial) of a number. $n \in \mathbb{N}$
 
 # Constants
 * `math.pi`: [Pi](https://en.wikipedia.org/wiki/Pi). $3.141592653589793$
