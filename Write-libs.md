@@ -1,6 +1,7 @@
 # Write libraries for Nougaro
 You are a Nougaro developer, and you want to write an amazing library to inplement python amazing things in Nougaro? You're at the right place!!
 
+# Write libs in Nougaro
 ## Requirements
 You need to know how to code in Nougaro.
 
@@ -15,7 +16,7 @@ You can find examples of built-in modules written in Nougaro in the `lib_` folde
 
 # Write libs in Python
 > [!WARNING]
-> Everything changed in 0.16.0-beta
+> Everything changed in 0.16.0-beta and in 0.19.0-beta
 
 ## Requirements
 You need to know how to code in Python. Don't worry, that's easy ;)
