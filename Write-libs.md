@@ -1,7 +1,6 @@
 # Write libraries for Nougaro
 You are a Nougaro developer, and you want to write an amazing library to inplement python amazing things in Nougaro? You're at the right place!!
 
-# Write libs in Nougaro
 ## Requirements
 You need to know how to code in Nougaro.
 
@@ -44,15 +43,15 @@ If your lib contains constants, you can add them to the code, outside any class.
 
 Use `py2noug` function imported from `lib_to_make_libs` to convert Python values to Nougaro values.
 
-Python types that can be converted into Nougaro values are: `str`, `int`, `float`, `bool` (which is converted to 0 or 1), `list`, `tuple` (converted into list), `None`. Other types will return generic value `Value`, which you can't make anything with...
+Python types that can be converted into Nougaro values are: `str`, `int`, `float`, `bool` (which is converted to 0 or 1), `list`, `tuple` (converted into list), `dict` (converted into a list of lists, each sub-list is `[key, value]`), `None`. Other types will return generic value `Value`, which you can't make anything with...
 
 Example:
 ```python
-AMAZING_CONSTANT = py2noug(3)   # will be Number(3), type 'int'
-ANOTHER_AMAZING_CONSTANT = py2noug("Hello world :)")  # will be String("Hello world :)"), type 'str'
+AMAZING_CONSTANT = py2noug(3, *default_pos())   # will be Number(3), type 'int'
+ANOTHER_AMAZING_CONSTANT = py2noug("Hello world :)", *default_pos())  # will be String("Hello world :)"), type 'str'
 ```
 
-(py2noug is imported in `lib_to_make_libs`)
+(`py2noug` and `default_pos` are imported from `lib_to_make_libs`)
 
 ### Lib with functions
 If you want functions in your lib, paste this code in your file (replace the generic names/texts with appropriate things):
@@ -73,7 +72,7 @@ class YourModuleName(ModuleFunction):
 Then, to add a function, add a method in this class following this syntax:
 
 ```python
-    def execute_function_name(self, context):
+    def execute_function_name(self, context: Context):
         """ Docstring (optional) """
         assert context.symbol_table is not None
         ...
@@ -107,12 +106,14 @@ If your parameter is optional and that the user didn’t specified it, the defau
 Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters. The corresponding issue is [#10](https://github.com/jd-develop/nougaro/issues/10).)
 
 ### Values
-**WATCH OUT!!** You often have to switch between Nougaro and Python values! To convert python to Nougaro values, use `py2noug` function. To convert Nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`.
+> [!Important]
+> You often have to switch between Nougaro and Python values! To convert python to Nougaro values, use `py2noug` function. To convert Nougaro to python values, use `noug2py`. Both functions are imported from `lib_to_make_libs`. You reed a position with `py2noug`: you can simply put `self.pos_start` and `self.pos_end` or the position of any value you want.
 
 ### What to return? Values and errors.
-If you don't need to return anything, simply use `return RTResult().success(NoneValue(False))`.
+If you don't need to return anything, simply use `return RTResult().success(NoneValue(*default_pos(), False))`.
 
-**Return errors**: Oops! It crashed! How to say it to the user under a good shape?
+#### Return errors
+Oops! It crashed! How to say it to the user under a good shape?
 Simply use this syntax:
 ```python
     return RTResult().failure(NameOfTheError(
@@ -137,13 +138,11 @@ You can replace `self` by any Nougaro value, such as your arguments.
 For example, in the lib `math`:
 ```python
     if value.value < 0:  # we check if the value is greater than (or equal to) 0
-            assert value.pos_start is not None
-            assert value.pos_end is not None
-            return RTResult().failure(RTArithmeticError(
-                value.pos_start, value.pos_end,
-                "first argument of the built-in function 'math.sqrt' must be greater than (or equal to) 0.",
-                exec_context, "lib_.math_.Math.execute_math_sqrt"
-            ))
+        return RTResult().failure(RTArithmeticError(
+            value.pos_start, value.pos_end,
+            "first argument of the built-in function 'math.sqrt' must be greater than (or equal to) 0.",
+            exec_context, "lib_.math_.Math.execute_math_sqrt"
+        ))
 ```
 
 All the errors available in a Module:
@@ -155,14 +154,15 @@ All the errors available in a Module:
 * `RTFileNotFoundError`: FileNotFoundError
 * `RTAssertionError`: AssertionError (not useful in libs...)
 
-**Return values**: To return a *Nougaro* value, use
+#### Return values
+To return a *Nougaro* value, use
 ```python
 return RTResult().success(value)
 ```
 
 To return a *Python* value, use
 ```python
-return RTResult().success(noug2py(value))
+return RTResult().success(py2noug(value, self.pos_start, self.pos_end))
 ```
 
 ## `WHAT_TO_IMPORT` : DO NOT forget that one!!
