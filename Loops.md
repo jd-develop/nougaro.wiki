@@ -37,16 +37,16 @@ For `for` loops, start value CAN BE LESS THAN end value!! In this case, don't fo
 ## `do ... then loop while` behaviour
 The fist time the loop is executed, the `do` body is executed even if the condition is false, then it executes like a normal `while` loop.
 
-# `break`, `continue`
+## `break`, `continue`
 * The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list (but `None` is appended instead). You can use `break and return ...` to return a specific value.
 * The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. `continue` adds `None` to the returned list.
 * `continue` and `break` work normally at the first execution of a `do` body.
 
-# Returns
+## Returned value
 * By default, it returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, you can use the syntax `list(-1)` or `list / -1`.
 * If you use the `break and return ...` syntax, the loop return the value you specified.
 
-# Examples
+## Examples
 
 * `while foo == bar or variable <= foo then var foo = foo + 1`
 * `for foo = 10 to 20 then var bar = bar + foo + variable/3`
