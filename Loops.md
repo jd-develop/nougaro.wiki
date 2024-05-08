@@ -1,10 +1,10 @@
 # Loops
 ## List
-| Nougaro                | Python    | C#              |
-|------------------------|-----------|-----------------|
-| while                  | while     | while           |
-| for                    | for       | for and foreach |
-| do ... then loop while | (nothing) | do ... while    |
+| Nougaro                  | Python    | C#                  |
+|--------------------------|-----------|---------------------|
+| `while`                  | `while`   | `while`             |
+| `for`                    | `for`     | `for` and `foreach` |
+| `do ... then loop while` | (nothing) | `do ... while`      |
 ## Usage
 * ```
   while <cond> then
@@ -34,17 +34,17 @@
 ## Note for `for` loops
 For `for` loops, start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
 
-## `DO ... THEN LOOP WHILE` BEHAVIOR
+## `do ... then loop while` behaviour
 The fist time the loop is executed, the `do` body is executed even if the condition is false, then it executes like a normal `while` loop.
 
 # `break`, `continue`
-* The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list.
-* The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. If there is a returned list and depending of the loop and the code within, `continue` can add `None` or absolutly nothing to the list.
+* The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list (but `None` is appended instead). You can use `break and return ...` to return a specific value.
+* The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. `continue` adds `None` to the returned list.
 * `continue` and `break` work normally at the first execution of a `do` body.
 
 # Returns
-* If you use the multi-line statement, it returns `None`.
-* If you use the single-line statement, it returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, just divide the entire loop by -1.
+* By default, it returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, you can use the syntax `list(-1)` or `list / -1`.
+* If you use the `break and return ...` syntax, the loop return the value you specified.
 
 # Examples
 
@@ -72,4 +72,10 @@ The fist time the loop is executed, the `do` body is executed even if the condit
   then loop while a != 20
   ```
  In the case below, `list_` is equal to `[0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19]`.
+* ```
+  var list_ = [...]
+  for i in list_ then
+      if i%5 == 0 then break and return "The list contains a multiple of 5!"
+  end
+  ```
 * example: `examples/reverse_string.noug` (execute with `example("reverse_string")`)
