@@ -34,6 +34,9 @@
 ## Note for `for` loops
 For `for` loops, start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
 
+## Labels
+You can label a loop using `for:label`, `while:label` or `do:label`. You can use labels with `break` and `continue`.
+
 ## `do ... then loop while` behaviour
 The fist time the loop is executed, the `do` body is executed even if the condition is false, then it executes like a normal `while` loop.
 
@@ -41,6 +44,8 @@ The fist time the loop is executed, the `do` body is executed even if the condit
 * The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list (but `None` is appended instead). You can use `break and return ...` to return a specific value.
 * The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. `continue` adds `None` to the returned list.
 * `continue` and `break` work normally at the first execution of a `do` body.
+* `continue:label` will continue the loop that has this label. If you’re in an `:inner` loop inside a `:label` loop, the `:inner` loop will break and the `:label` loop will continue.
+* `break:label` will break the loop that has this label. If you’re in an `:inner` loop inside a `:label` loop, the `:inner` AND the `:label` loop will break.
 
 ## Returned value
 * By default, it returns a [list](https://github.com/jd-develop/nougaro/wiki/Lists) of the values of `<expr>` after `then`. To get the last value, you can use the syntax `list(-1)` or `list / -1`.
