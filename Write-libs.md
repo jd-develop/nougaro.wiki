@@ -70,6 +70,15 @@ class YourModuleName(ModuleFunction):
         return self.set_context_and_pos_to_a_copy(copy)
 ```
 
+> [!Important]
+> After 0.20.0-beta, you will need to add the following code inside your class:
+> ```python
+>    def get_comparison_eq(self, other: Value):
+>        if isinstance(other, YourModuleName):
+>            return Number(self.name == other.name, self.pos_start, other.pos_end).set_context(self.context), None
+>        return Number(False, self.pos_start, other.pos_end).set_context(self.context), None
+> ```
+
 Then, to add a function, add a method in this class following this syntax:
 
 ```python
