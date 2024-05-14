@@ -41,6 +41,9 @@ You can label a loop using `for:label`, `while:label` or `do:label`. You can use
 The fist time the loop is executed, the `do` body is executed even if the condition is false, then it executes like a normal `while` loop.
 
 ## `break`, `continue`
+> [!Important]
+> In 0.20.0, `break` and `continue` will no longer append `None` to the return list, except if the `appendNoneOnBreak` or `appendNoneOnContinue` [metas](https://github.com/jd-develop/nougaro/wiki/Metas) are enabled.
+
 * The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list (but `None` is appended instead). You can use `break and return ...` to return a specific value.
 * The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. `continue` adds `None` to the returned list.
 * `continue` and `break` work normally at the first execution of a `do` body.
