@@ -31,8 +31,8 @@
 * `for <identifier> in <list|str> then <statement>`
 * `do <statement> then loop while <condition>`
 
-## Note for `for` loops
-For `for` loops, start value CAN BE LESS THAN end value!! In this case, don't forget to give a negative step.
+> [!Note]
+> In `for` loops, the start value can be less than the end value. In that case, don’t forget to give a negative step!
 
 ## Labels
 You can label a loop using `for:label`, `while:label` or `do:label`. You can use labels with `break` and `continue`.
