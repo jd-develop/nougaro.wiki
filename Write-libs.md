@@ -37,6 +37,8 @@ Paste this generic code in your file:
 from lib_.lib_to_make_libs import *  # useful stuff to make libs.
 # built-in python imports
 # here put the useful python imports your module will need ;)
+
+__LIB_VERSION__ = 1
 ```
 
 ### Lib with constants
