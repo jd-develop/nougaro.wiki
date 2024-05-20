@@ -217,21 +217,21 @@ DEBUG mode is now ENABLED.
 [<module debug>, None]
 nougaro> thisisnotdefined
 [identifier:"thisisnotdefined", end of file]
-list:[(bin_op_comp:([var_access:[identifier:"thisisnotdefined"](False)]), False)]
-(from src.runtime.interpreter.Interpreter.visit_VarAccessNode)
+list:[(var_access:[identifier:"thisisnotdefined"], False)]
+(from src.runtime.interpreter.Interpreter.visit_VarAccessNode (is NOT lib and close match in symbol table))
 Traceback (most recent call last):
  In file <stdin>, line 1, in <program>:
 
-	thisisnotdefined
- 	^^^^^^^^^^^^^^^^
+        thisisnotdefined
+        ^^^^^^^^^^^^^^^^
  NotDefinedError: name 'thisisnotdefined' is not defined. Did you mean 'is_none'?
 nougaro> this is a syntax error
 [identifier:"this", identifier:"is", identifier:"a", identifier:"syntax", identifier:"error", end of file]
-(from src.parser.parser.Parser.parse)
-In file <stdin>, line 1 : 
-	this is a syntax error
- 	     ^^
- InvalidSyntaxError: invalid syntax.
+(from src.parser.parser.Parser.statements)
+In file <stdin>, line 1: 
+        this is a syntax error
+             ^^
+ InvalidSyntaxError: unexpected token: identifier:"is".
 nougaro>
 ```
 
