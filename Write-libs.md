@@ -161,6 +161,10 @@ All the errors available in a Module:
 * `RTTypeErrorF`: TypeError (you give a Number but you need a String)
 * `RTFileNotFoundError`: FileNotFoundError
 * `RTAssertionError`: AssertionError (not useful in libs...)
+* `RTAttributeError`: AttributeError
+* `RTOverflowError`: OverflowError
+* `RTRecursionError`: RecursionError (new in 0.20.0)
+* `PythonError`: PythonError: an error due to Python. Don’t put a str error message: pass directly the Python Exception.
 
 #### Return values
 To return a *Nougaro* value, use
