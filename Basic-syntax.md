@@ -18,6 +18,8 @@ Numbers can be written under these forms:
 * `-12.3e2`
 * `+12.3e2`
 * `123e-2`
+* `123e+2`
+* `12.3e+2`
 
 Other bases:
 * `0b01110` (base 2, binary)
