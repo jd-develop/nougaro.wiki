@@ -38,8 +38,13 @@ from lib_.lib_to_make_libs import *  # useful stuff to make libs.
 # built-in python imports
 # here put the useful python imports your module will need ;)
 
-__LIB_VERSION__ = 1
+__LIB_VERSION__ = 2
 ```
+
+>[!Note]
+> Lib versions depending on Nougaro versions:
+> * prior to 0.20.0: `1`
+> * 0.20.0: `2`
 
 ### Lib with constants
 If your lib contains constants, you can add them to the code, outside any class.
@@ -76,6 +81,14 @@ class YourModuleName(ModuleFunction):
             return Number(self.name == other.name, self.pos_start, other.pos_end).set_context(self.context), None
         return Number(False, self.pos_start, other.pos_end).set_context(self.context), None
 ```
+
+>[!Important]
+> In 0.20.0, you will have to replace the `get_comparison_eq` method by the new `is_eq` method with a simpler syntax:
+> ```python
+> def is_eq(self, other: Value):
+>      return isinstance(other, YourModuleName) and self.name == other.name
+> ```
+>
 
 Then, to add a function, add a method in this class following this syntax:
 
