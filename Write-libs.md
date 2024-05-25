@@ -1,4 +1,3 @@
-# Write libraries for Nougaro
 You are a Nougaro developer, and you want to write an amazing library to inplement python amazing things in Nougaro? You're at the right place!!
 
 # Write libs in Nougaro
