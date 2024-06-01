@@ -206,7 +206,6 @@ class YourErrorName(RunTimeError):
     """YourErrorName is an error that can be triggered ONLY via functions in this module."""
     def __init__(self, pos_start: Position, pos_end: Position, details: str, context: Context, origin_file: str = "lib_.(nameofthelib)_"):
         super().__init__(pos_start, pos_end, details, context, rt_error=False, error_name="YourErrorName", origin_file=origin_file)
-        self.context = context
 ```
 
 Then, call it like any other errors (like [this](https://github.com/jd-develop/nougaro/wiki/Write-libs#what-to-return-values-and-errors))
