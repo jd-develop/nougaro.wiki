@@ -60,7 +60,7 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
   * `timsort` is Python’s default algorithm
   * `stalin` sends to gulag values that are not sorted (i.e. pop them from the list). Example: `[1, 4, 3, 7, 6, 10, 2, 5, 23]` will be sorted as `[1, 4, 7, 10, 23]`.
   * `sleep`sort take only a list of positive integers. It starts as many threads as elements in the list, and each thread waits for as much seconds as the element. For instance, when the list `[5, 2, 3, 0]` is passed in sleepsort, it starts by launching 4 threads that wait for 5, 2, 3 and 0 seconds. When a thread finishes to wait, it append its element to the list. Use the mode `sleep-verbose` to see what’s happening.
-  * `miracle`sort literally waits for a miracle. It checks if the list is sorted, and if it is not, it checks again. If a cosmic ray (or another miracle) flips the right bits in your RAM so the list is sorted, miraclesort will return the sorted list.
+  * `miracle`sort literally waits for a miracle. It checks if the list is sorted, and if it is not, it checks again. If a cosmic ray (or [another miracle](https://github.com/jd-develop/nougaro/wiki/miraclesort.webm)) flips the right bits in your RAM so the list is sorted, miraclesort will return the sorted list.
   * `panic`sort checks if the list is sorted. If so, it returns it. If the list is not sorted, this causes a segfault.
 
 ## License
