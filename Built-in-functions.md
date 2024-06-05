@@ -64,10 +64,10 @@ Note: Python `isinstance()` returns `True` if `value` is an object of the given 
   * `panic`sort checks if the list is sorted. If so, it returns it. If the list is not sorted, this causes a segfault.
 
 ## License
-* `__gpl__(print_in_term)`: if `print_in_term` is `True`, prints the General Public Liscence 3.0 in the terminal. Else, opens it in the default system program. `print_in_term` is optional (default: `False`)
+* `__gpl__(print_in_term)`: if `print_in_term` is `True`, prints the General Public License 3.0 in the terminal. Otherwise, it opens the GPL in the default system program. `print_in_term` is optional (default: `False`)
 
 ## Files
-* `path_exists(path)`: return `True` (`1`) if the path exists, `False` (`0`) if not.
+* `path_exists(path)`: return `True` (`1`) if the path exists, `False` (`0`) otherwise.
 
 ## Technical
 * `exit(stop_code)`: just quits the interpreter. `stop_code` is optional.
