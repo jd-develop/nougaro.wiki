@@ -1,4 +1,4 @@
-# Definition
+## Definition
 
 * To define a function, use def keyword and the arrow: `def <name>(param1, param2) -> <some code here>`
 * You can omit the name, but in this case you have to call directly the function or to store it in a variable: `(def (param1) -> <some code here>)(<arg1>)` / `var somefunc = def (param1) -> <some code here>`
@@ -8,20 +8,38 @@
     <some code here>
   end
   ```
-* Note that the args given and the variables created inside the function are deleted at the end of the function execution.
-* Note that the variables created outside the function and before its definition are accessible inside the fonction, but modifications are not saved.
+* Note that the arguments given and the variables created inside the function are deleted at the end of the function execution.
+* Note that the variables created outside the function and before its definition are accessible inside the function, but modifications are not saved.
 * There can be 0 parameters.
 
-# `return` statement
+## Optional parameters
+> [!Note]
+> New in 0.22.0-beta
+
+To define optional parameters, use this syntax:
+```
+def <name>(param1, param2, param3)(optional_param1=default_value, optional_param2=default_value)
+    <some code here>
+end
+```
+
+## `return` statement
 
 In the code executed by your function, there can be the `return` statement. It stops the function. If a value is placed after the statement, the function will return this value at the call. In the other cases, it will return `None`.
 
-# Call
+## Call
 
-* Call your function simply with parenthesis with args inside like this : `func(arg1, arg2)`
-* You can store args in a list and use `*list`. E.g. `func(*list_)`,  `func(*[1, 2, 3])`.
+* Call your function simply with parenthesis with arguments inside like this : `func(arg1, arg2)`
+* You can store arguments in a list and use `*list`. E.g. `func(*list_)`,  `func(*[1, 2, 3])`.
 
-# Examples
+### Optional arguments
+> [!Note]
+> New in 0.22.0-beta
+
+* You can omit optional arguments, which will set them to their default value.
+* In this case: `def name(param1, param2, param3)(optional_param1=default_value, optional_param2=default_value)`, if you want to keep `optional_param1` to its default value but not `optional_param2`, you can use: `name(argument1, argument2, argument3, <default>, optional_argument2)` (keep `<` and `>` around `<default>`)
+
+## Examples
 
 ```
 def foo(a, b) -> a*b - b
