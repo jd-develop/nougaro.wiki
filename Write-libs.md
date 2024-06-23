@@ -37,13 +37,15 @@ from lib_.lib_to_make_libs import *  # useful stuff to make libs.
 # built-in python imports
 # here put the useful python imports your module will need ;)
 
-__LIB_VERSION__ = 2
+__LIB_VERSION__ = 4
 ```
 
 >[!Note]
 > Lib versions depending on Nougaro versions:
 > * prior to 0.20.0: `1`
 > * 0.20.0: `2`
+> * 0.21.0: `3`
+> * 0.22.0: `4`
 
 ### Lib with constants
 If your lib contains constants, you can add them to the code, outside any class.
@@ -75,17 +77,17 @@ class YourModuleName(ModuleFunction):
         copy = YourModuleName(self.name)
         return self.set_context_and_pos_to_a_copy(copy)
 
-    def get_comparison_eq(self, other: Value):
-        if isinstance(other, YourModuleName):
-            return Number(self.name == other.name, self.pos_start, other.pos_end).set_context(self.context), None
-        return Number(False, self.pos_start, other.pos_end).set_context(self.context), None
+    def is_eq(self, other: Value):
+        return isinstance(other, YourModuleName) and self.name == other.name
 ```
 
->[!Important]
-> In 0.20.0, you will have to replace the `get_comparison_eq` method by the new `is_eq` method with a simpler syntax:
+>[!Note]
+> Prior to 0.20.0, the method `is_eq` was named `get_comparison_eq` and had this syntax:
 > ```python
-> def is_eq(self, other: Value):
->      return isinstance(other, YourModuleName) and self.name == other.name
+>     def get_comparison_eq(self, other: Value):
+>         if isinstance(other, YourModuleName):
+>             return Number(self.name == other.name, self.pos_start, other.pos_end).set_context(self.context), None
+>         return Number(False, self.pos_start, other.pos_end).set_context(self.context), None
 > ```
 >
 
@@ -104,10 +106,13 @@ Then, to add a function, add a method in this class following this syntax:
         "should_respect_args_number": True,
         # The two following values are used internally.
         # They are not documented, don’t set them to True except if you know what you’re doing.
-        "run_noug_dir_work_dir": False,
+        "run_noug_dir": False,
         "noug_dir": False
     }
 ```
+
+>[!Note]
+> Prior to 0.22.0-beta, the key `"run_noug_dir"` was called `"run_noug_dir_work_dir"`.
 
 * keys `param_names` and `optional_params` should be of type `list[str]`.
 * `should_respect_args_number` is a bool. It is `True` when the number of given arguments should match with the number of parameters, and `False` if not.
@@ -121,9 +126,10 @@ To get the arguments given by the user in your functions, use
 ```
 Replace the identifier by the one you given to the parameter.
 
-If your parameter is optional and that the user didn’t specified it, the default value is `None`.
+If your parameter is optional and that the user didn’t specified it, the default value is a Python `None` (not a Nougaro `NoneValue`).
 
-Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters. The corresponding issue is [#10](https://github.com/jd-develop/nougaro/issues/10).)
+> [!Warning]
+> Please don’t use `.get` symbol table method, it does NOT work in modules (even if it looks like) and should NOT be used. (The short explanation why is that this method looks for the name also in parent symbol table, so if an optional param is not given but the user defined a variable with that name, it will be taken as the value for that param, which is not what we want. We don’t care about parent symbol table, so we just look in the current symbol table which only contains the parameters. The corresponding issue is [#10](https://github.com/jd-develop/nougaro/issues/10).)
 
 ### Values
 > [!Important]
