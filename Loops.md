@@ -1,9 +1,9 @@
 # Loops
 ## List
-| Nougaro                  | Python    | C#                  |
+| Nougaro                  | Python    | C/C++               |
 |--------------------------|-----------|---------------------|
 | `while`                  | `while`   | `while`             |
-| `for`                    | `for`     | `for` and `foreach` |
+| `for`                    | `for`     | `for`               |
 | `do ... then loop while` | (nothing) | `do ... while`      |
 ## Usage
 * ```
@@ -42,10 +42,10 @@ The fist time the loop is executed, the `do` body is executed even if the condit
 
 ## `break`, `continue`
 > [!Important]
-> In 0.20.0, `break` and `continue` will no longer append `None` to the return list, except if the `appendNoneOnBreak` or `appendNoneOnContinue` [metas](https://github.com/jd-develop/nougaro/wiki/Metas) are enabled.
+> Prior to 0.20.0, `break` and `continue` did append `None` to the return list. To re-enable this behaviour, you can enable `appendNoneOnBreak` or `appendNoneOnContinue` [metas](https://github.com/jd-develop/nougaro/wiki/Metas).
 
-* The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list (but `None` is appended instead). You can use `break and return ...` to return a specific value.
-* The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended. `continue` adds `None` to the returned list.
+* The `break` statement completely stops the loop. If there is a returned list, the value is not added to this list. You can use `break and return ...` to return a specific value.
+* The `continue` statement omit the code after it, and execute another time the loop like if the last time was ended.
 * `continue` and `break` work normally at the first execution of a `do` body.
 * `continue:label` will continue the loop that has this label. If you’re in an `:inner` loop inside a `:label` loop, the `:inner` loop will break and the `:label` loop will continue.
 * `break:label` will break the loop that has this label. If you’re in an `:inner` loop inside a `:label` loop, the `:inner` AND the `:label` loop will break.
