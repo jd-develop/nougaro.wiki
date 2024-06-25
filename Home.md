@@ -1,5 +1,12 @@
 Welcome to the Nougaro wiki!
 
+> [!Warning]
+>
+> # THIS WIKI IS OUT OF DATE
+> 
+> Please use the new [documentation](https://nougaro.github.io/documentation)!
+
+
 Here you can find documentation about the Nougaro programming language!
 
 If you want to learn the language, visit pages following theses steps:
